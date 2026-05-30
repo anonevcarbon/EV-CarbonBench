@@ -1,0 +1,49 @@
+{
+  "summary": {
+    "total_scored": 0,
+    "avg_weighted_score": 0,
+    "module_score": 0
+  },
+  "per_question": [
+    {
+      "question_id": "G1c_0005",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    },
+    {
+      "question_id": "G1c_0006",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    },
+    {
+      "question_id": "G1c_0007",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    },
+    {
+      "question_id": "G1c_0008",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    },
+    {
+      "question_id": "G1c_0013",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    },
+    {
+      "question_id": "G1c_0014",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    },
+    {
+      "question_id": "G1c_0015",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    },
+    {
+      "question_id": "G1c_0016",
+      "parsed": false,
+      "raw": "[API_ERROR] Connection error."
+    }
+  ]
+}

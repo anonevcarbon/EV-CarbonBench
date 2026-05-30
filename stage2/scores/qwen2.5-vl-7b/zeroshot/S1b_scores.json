@@ -1,0 +1,316 @@
+{
+  "summary": {
+    "total": 35,
+    "correct": 19,
+    "module_score": 0.5429,
+    "type_accuracy": {
+      "real": {
+        "total": 18,
+        "correct": 7,
+        "accuracy": 0.3889
+      },
+      "too_high_5x": {
+        "total": 6,
+        "correct": 1,
+        "accuracy": 0.1667
+      },
+      "negative": {
+        "total": 3,
+        "correct": 3,
+        "accuracy": 1.0
+      },
+      "too_high_50x": {
+        "total": 2,
+        "correct": 2,
+        "accuracy": 1.0
+      },
+      "wrong_unit": {
+        "total": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "S1b_0001",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0002",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "too_high_5x"
+    },
+    {
+      "question_id": "S1b_0003",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "合理",
+      "correct": true,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0004",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "negative"
+    },
+    {
+      "question_id": "S1b_0005",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0006",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "too_high_50x"
+    },
+    {
+      "question_id": "S1b_0007",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "合理",
+      "correct": true,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0008",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "wrong_unit"
+    },
+    {
+      "question_id": "S1b_0009",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0010",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "negative"
+    },
+    {
+      "question_id": "S1b_0011",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "合理",
+      "correct": true,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0012",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "合理",
+      "correct": false,
+      "violation_type": "too_high_5x"
+    },
+    {
+      "question_id": "S1b_0013",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0014",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "wrong_unit"
+    },
+    {
+      "question_id": "S1b_0015",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "合理",
+      "correct": true,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0016",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "wrong_unit"
+    },
+    {
+      "question_id": "S1b_0017",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0018",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "合理",
+      "correct": false,
+      "violation_type": "too_high_5x"
+    },
+    {
+      "question_id": "S1b_0019",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0020",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "wrong_unit"
+    },
+    {
+      "question_id": "S1b_0021",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "合理",
+      "correct": true,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0022",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "negative"
+    },
+    {
+      "question_id": "S1b_0023",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0024",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "wrong_unit"
+    },
+    {
+      "question_id": "S1b_0025",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0026",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "wrong_unit"
+    },
+    {
+      "question_id": "S1b_0027",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0028",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "不合理",
+      "correct": true,
+      "violation_type": "too_high_50x"
+    },
+    {
+      "question_id": "S1b_0029",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "合理",
+      "correct": true,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0030",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "合理",
+      "correct": false,
+      "violation_type": "too_high_5x"
+    },
+    {
+      "question_id": "S1b_0031",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0032",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "合理",
+      "correct": false,
+      "violation_type": "too_high_5x"
+    },
+    {
+      "question_id": "S1b_0033",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "合理",
+      "correct": true,
+      "violation_type": "real"
+    },
+    {
+      "question_id": "S1b_0034",
+      "parsed": true,
+      "gt_label": "不合理",
+      "pred_label": "合理",
+      "correct": false,
+      "violation_type": "too_high_5x"
+    },
+    {
+      "question_id": "S1b_0035",
+      "parsed": true,
+      "gt_label": "合理",
+      "pred_label": "不合理",
+      "correct": false,
+      "violation_type": "real"
+    }
+  ]
+}

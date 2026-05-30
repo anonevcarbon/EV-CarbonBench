@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "total": 20,
+    "table_parse_rate": 1.0,
+    "column_compliance": 1.0,
+    "summary_row_rate": 1.0,
+    "module_score": 1.0
+  },
+  "per_question": [
+    {
+      "question_id": "G3b_0001",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0002",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0003",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0004",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0005",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0006",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0007",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0008",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0009",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0010",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0011",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0012",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0013",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0014",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0015",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0016",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0017",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0018",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0019",
+      "valid": true,
+      "cols_ok": true
+    },
+    {
+      "question_id": "G3b_0020",
+      "valid": true,
+      "cols_ok": true
+    }
+  ]
+}

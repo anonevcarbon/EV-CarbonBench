@@ -1,0 +1,313 @@
+{
+  "summary": {
+    "total": 30,
+    "detection_accuracy": 0.5,
+    "attribution_accuracy": 0.1333,
+    "detection_correct": 15,
+    "attribution_correct": 2,
+    "n_conflict_cases": 15,
+    "module_score": 0.3167
+  },
+  "per_question": [
+    {
+      "question_id": "S3_conflict_0001",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "地形图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0002",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "地形图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0003",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "路网图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0004",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "路网图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0005",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "路网图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0006",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "地形图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0007",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0008",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "路网图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0009",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "卫星图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": true
+    },
+    {
+      "question_id": "S3_conflict_0010",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "用地图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0011",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "路网图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0012",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0013",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0014",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0015",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0016",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "用地图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0017",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0018",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0019",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "地形图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0020",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0021",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0022",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0023",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0024",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0025",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "卫星图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": true
+    },
+    {
+      "question_id": "S3_conflict_0026",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "用地图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0027",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0028",
+      "parsed": true,
+      "gt_judgment": "冲突",
+      "pred_judgment": "冲突",
+      "gt_attribution": "地形图",
+      "pred_attribution": "卫星图",
+      "detection_correct": true,
+      "attribution_correct": false
+    },
+    {
+      "question_id": "S3_conflict_0029",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    },
+    {
+      "question_id": "S3_conflict_0030",
+      "parsed": true,
+      "gt_judgment": "一致",
+      "pred_judgment": "冲突",
+      "gt_attribution": "无",
+      "pred_attribution": "卫星图",
+      "detection_correct": false,
+      "attribution_correct": null
+    }
+  ]
+}

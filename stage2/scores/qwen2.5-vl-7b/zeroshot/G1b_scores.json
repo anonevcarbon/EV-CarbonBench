@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "total": 11,
+    "correct": 0,
+    "module_score": 0.0
+  },
+  "per_question": [
+    {
+      "question_id": "G1b_0004",
+      "correct": false,
+      "gt": "高（城区）"
+    },
+    {
+      "question_id": "G1b_0005",
+      "correct": false,
+      "gt": "否"
+    },
+    {
+      "question_id": "G1b_0006",
+      "correct": false,
+      "gt": "高密度城区"
+    },
+    {
+      "question_id": "G1b_0007",
+      "correct": false,
+      "gt": "否"
+    },
+    {
+      "question_id": "G1b_0010",
+      "correct": false,
+      "gt": "高密度城区"
+    },
+    {
+      "question_id": "G1b_0011",
+      "correct": false,
+      "gt": "相对单一"
+    },
+    {
+      "question_id": "G1b_0012",
+      "correct": false,
+      "gt": "A"
+    },
+    {
+      "question_id": "G1b_0013",
+      "correct": false,
+      "gt": "混合多样"
+    },
+    {
+      "question_id": "G1b_0014",
+      "correct": false,
+      "gt": "A"
+    },
+    {
+      "question_id": "G1b_0016",
+      "correct": false,
+      "gt": "起伏"
+    },
+    {
+      "question_id": "G1b_0017",
+      "correct": false,
+      "gt": "否"
+    }
+  ]
+}

@@ -1,0 +1,1220 @@
+{
+  "summary": {
+    "total_questions": 150,
+    "successfully_parsed": 150,
+    "parse_failures": 0,
+    "module_score": 0.1253,
+    "mean_MAPE": 25.5025,
+    "tier_distribution": {
+      "high(<=10%)": 4,
+      "reasonable(10-30%)": 3,
+      "large_dev(30-100%)": 26,
+      "order_ok(100-500%)": 23,
+      "order_wrong(>500%)": 94
+    },
+    "PC_positive_rate": 0.94,
+    "PC_rate_in_range": 0.2067
+  },
+  "per_question": [
+    {
+      "question_id": "S1_0001",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.015018,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0002",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.014667,
+      "pred_e_seg_kwh": 0.84,
+      "percentage_error": 56.2714,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0003",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.00622,
+      "pred_e_seg_kwh": 0.00075,
+      "percentage_error": 0.8794,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0004",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.008733,
+      "pred_e_seg_kwh": 0.34,
+      "percentage_error": 37.9328,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0005",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.024859,
+      "pred_e_seg_kwh": 0.36,
+      "percentage_error": 13.4817,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0006",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.012672,
+      "pred_e_seg_kwh": 0.9,
+      "percentage_error": 70.0227,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0007",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.022756,
+      "pred_e_seg_kwh": 0.123,
+      "percentage_error": 4.4052,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0008",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006167,
+      "pred_e_seg_kwh": 0.28,
+      "percentage_error": 44.403,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0009",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.00202,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 58.4059,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0010",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.04898,
+      "pred_e_seg_kwh": 0.15,
+      "percentage_error": 2.0625,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0011",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006782,
+      "pred_e_seg_kwh": 0.28,
+      "percentage_error": 40.2858,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0012",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.016288,
+      "pred_e_seg_kwh": 0.25,
+      "percentage_error": 14.3487,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0013",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.01043,
+      "pred_e_seg_kwh": 0.075,
+      "percentage_error": 6.1908,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0014",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006274,
+      "pred_e_seg_kwh": 0.73,
+      "percentage_error": 115.3532,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0015",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.001444,
+      "pred_e_seg_kwh": 0.00024,
+      "percentage_error": 0.8338,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0016",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.023369,
+      "pred_e_seg_kwh": 0.82,
+      "percentage_error": 34.0892,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0017",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.019702,
+      "pred_e_seg_kwh": 0.36,
+      "percentage_error": 17.2723,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0018",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.00348,
+      "pred_e_seg_kwh": 0.087,
+      "percentage_error": 24.0,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0019",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.014327,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 15.7516,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0020",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011665,
+      "pred_e_seg_kwh": 0.23,
+      "percentage_error": 18.7171,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0021",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.005515,
+      "pred_e_seg_kwh": 0.09,
+      "percentage_error": 15.3191,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0022",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.068668,
+      "pred_e_seg_kwh": 0.35,
+      "percentage_error": 4.097,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0023",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.057057,
+      "pred_e_seg_kwh": 0.84,
+      "percentage_error": 13.7221,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0024",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.072565,
+      "pred_e_seg_kwh": 0.38,
+      "percentage_error": 4.2367,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0025",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.012187,
+      "pred_e_seg_kwh": 0.00032,
+      "percentage_error": 0.9737,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0026",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007732,
+      "pred_e_seg_kwh": 0.28,
+      "percentage_error": 35.2131,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0027",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.01446,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0028",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.010562,
+      "pred_e_seg_kwh": 0.036,
+      "percentage_error": 2.4084,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0029",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.001228,
+      "pred_e_seg_kwh": 0.045,
+      "percentage_error": 35.645,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0030",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006659,
+      "pred_e_seg_kwh": 0.18,
+      "percentage_error": 26.0311,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0031",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.003844,
+      "pred_e_seg_kwh": 0.48,
+      "percentage_error": 123.8699,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0032",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.020339,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0033",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.027502,
+      "pred_e_seg_kwh": 0.22,
+      "percentage_error": 6.9994,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0034",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.020575,
+      "pred_e_seg_kwh": 0.08,
+      "percentage_error": 2.8882,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0035",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.013882,
+      "pred_e_seg_kwh": 0.09,
+      "percentage_error": 5.4832,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0036",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.009257,
+      "pred_e_seg_kwh": 0.99,
+      "percentage_error": 105.9461,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0037",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.035276,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 5.8035,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0038",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007711,
+      "pred_e_seg_kwh": 0.08,
+      "percentage_error": 9.3748,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0039",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.02398,
+      "pred_e_seg_kwh": 0.0003,
+      "percentage_error": 0.9875,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0040",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007234,
+      "pred_e_seg_kwh": 0.0833,
+      "percentage_error": 10.5151,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0041",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.016049,
+      "pred_e_seg_kwh": 0.39,
+      "percentage_error": 23.3006,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0042",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.00154,
+      "pred_e_seg_kwh": 0.04,
+      "percentage_error": 24.974,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0043",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.005879,
+      "pred_e_seg_kwh": 0.36,
+      "percentage_error": 60.2349,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0044",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007644,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 3.1863,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0045",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007941,
+      "pred_e_seg_kwh": 0.72,
+      "percentage_error": 89.6687,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0046",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011551,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 19.7774,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0047",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.005462,
+      "pred_e_seg_kwh": 0.096,
+      "percentage_error": 16.576,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0048",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.017202,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 0.8602,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0049",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.027382,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0050",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.037704,
+      "pred_e_seg_kwh": 0.47,
+      "percentage_error": 11.4655,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0051",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006773,
+      "pred_e_seg_kwh": 0.945,
+      "percentage_error": 138.5246,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0052",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.012409,
+      "pred_e_seg_kwh": 0.024,
+      "percentage_error": 0.9341,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0053",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.025422,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 8.4406,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0054",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.009762,
+      "pred_e_seg_kwh": 1.2,
+      "percentage_error": 121.9256,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0055",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.033311,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 6.2048,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0056",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.015496,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 6.7439,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0057",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.016852,
+      "pred_e_seg_kwh": 0.18,
+      "percentage_error": 9.6812,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0058",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.020238,
+      "pred_e_seg_kwh": 0.34,
+      "percentage_error": 15.8001,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0059",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.025264,
+      "pred_e_seg_kwh": 0.03,
+      "percentage_error": 0.1875,
+      "tier_score": 0.7
+    },
+    {
+      "question_id": "S1_0060",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007037,
+      "pred_e_seg_kwh": 0.04,
+      "percentage_error": 4.6842,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0061",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.026105,
+      "pred_e_seg_kwh": 0.05,
+      "percentage_error": 0.9153,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0062",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.000693,
+      "pred_e_seg_kwh": 0.34,
+      "percentage_error": 489.6205,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0063",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.005105,
+      "pred_e_seg_kwh": 0.0003,
+      "percentage_error": 0.9412,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0064",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.023369,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 9.27,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0065",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.017737,
+      "pred_e_seg_kwh": 0.38,
+      "percentage_error": 20.4241,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0066",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.025348,
+      "pred_e_seg_kwh": 0.27,
+      "percentage_error": 9.6517,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0067",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.017212,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0068",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.019366,
+      "pred_e_seg_kwh": 0.27,
+      "percentage_error": 12.942,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0069",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.017071,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 0.8745,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0070",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.013949,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 1.2941,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0071",
+      "parsed": true,
+      "gt_e_seg_kwh": 4.8e-05,
+      "pred_e_seg_kwh": 0.0008,
+      "percentage_error": 15.6667,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0072",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.003092,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0073",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.025761,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 3.6582,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0074",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.019141,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 5.2693,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0075",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.000281,
+      "pred_e_seg_kwh": 0.00027,
+      "percentage_error": 0.0391,
+      "tier_score": 1.0
+    },
+    {
+      "question_id": "S1_0076",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.012805,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 1.499,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0077",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.010272,
+      "pred_e_seg_kwh": 0.36,
+      "percentage_error": 34.0467,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0078",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006156,
+      "pred_e_seg_kwh": 0.45,
+      "percentage_error": 72.0994,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0079",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.003185,
+      "pred_e_seg_kwh": 0.096,
+      "percentage_error": 29.1413,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0080",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.00351,
+      "pred_e_seg_kwh": 0.04,
+      "percentage_error": 10.396,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0081",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.008841,
+      "pred_e_seg_kwh": 0.82,
+      "percentage_error": 91.7497,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0082",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.001381,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0083",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.004683,
+      "pred_e_seg_kwh": 0.09,
+      "percentage_error": 18.2184,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0084",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.026962,
+      "pred_e_seg_kwh": 0.48,
+      "percentage_error": 16.8028,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0085",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.016196,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0086",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.025789,
+      "pred_e_seg_kwh": 0.39,
+      "percentage_error": 14.1227,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0087",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.01203,
+      "pred_e_seg_kwh": 0.89,
+      "percentage_error": 72.9817,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0088",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.009017,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 25.6164,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0089",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.005375,
+      "pred_e_seg_kwh": 0.0004,
+      "percentage_error": 0.9256,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0090",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.019873,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 11.0767,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0091",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.02539,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 8.4525,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0092",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.008618,
+      "pred_e_seg_kwh": 0.036,
+      "percentage_error": 3.1773,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0093",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006078,
+      "pred_e_seg_kwh": 0.08,
+      "percentage_error": 12.1622,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0094",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006409,
+      "pred_e_seg_kwh": 0.035,
+      "percentage_error": 4.4611,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0095",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.003731,
+      "pred_e_seg_kwh": 0.00027,
+      "percentage_error": 0.9276,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0096",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.001686,
+      "pred_e_seg_kwh": 0.0003,
+      "percentage_error": 0.8221,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0097",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.015022,
+      "pred_e_seg_kwh": 0.45,
+      "percentage_error": 28.9561,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0098",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.026523,
+      "pred_e_seg_kwh": 0.35,
+      "percentage_error": 12.1961,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0099",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.014451,
+      "pred_e_seg_kwh": 0.32,
+      "percentage_error": 21.1438,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0100",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.016197,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 6.4088,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0101",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.014256,
+      "pred_e_seg_kwh": 0.23,
+      "percentage_error": 15.1336,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0102",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007265,
+      "pred_e_seg_kwh": 0.35,
+      "percentage_error": 47.1762,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0103",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.004437,
+      "pred_e_seg_kwh": 0.096,
+      "percentage_error": 20.6362,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0104",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.002514,
+      "pred_e_seg_kwh": 0.18,
+      "percentage_error": 70.599,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0105",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011482,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 9.4511,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0106",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.012331,
+      "pred_e_seg_kwh": 0.24,
+      "percentage_error": 18.4631,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0107",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.018778,
+      "pred_e_seg_kwh": 0.035,
+      "percentage_error": 0.8639,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0108",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.03041,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 0.0523,
+      "tier_score": 1.0
+    },
+    {
+      "question_id": "S1_0109",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006211,
+      "pred_e_seg_kwh": 0.18,
+      "percentage_error": 27.9808,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0110",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.00459,
+      "pred_e_seg_kwh": 0.00032,
+      "percentage_error": 0.9303,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0111",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.001764,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 67.0272,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0112",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.012345,
+      "pred_e_seg_kwh": 0.045,
+      "percentage_error": 2.6452,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0113",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.007439,
+      "pred_e_seg_kwh": 0.00072,
+      "percentage_error": 0.9032,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0114",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.012302,
+      "pred_e_seg_kwh": 0.105,
+      "percentage_error": 7.5352,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0115",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.019743,
+      "pred_e_seg_kwh": 0.85,
+      "percentage_error": 42.0532,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0116",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.010748,
+      "pred_e_seg_kwh": 0.88,
+      "percentage_error": 80.8757,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0117",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.002724,
+      "pred_e_seg_kwh": 0.00072,
+      "percentage_error": 0.7357,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0118",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.000258,
+      "pred_e_seg_kwh": 0.08,
+      "percentage_error": 309.0775,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0119",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.0295,
+      "pred_e_seg_kwh": 0.027,
+      "percentage_error": 0.0847,
+      "tier_score": 1.0
+    },
+    {
+      "question_id": "S1_0120",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.045751,
+      "pred_e_seg_kwh": 0.035,
+      "percentage_error": 0.235,
+      "tier_score": 0.7
+    },
+    {
+      "question_id": "S1_0121",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.027796,
+      "pred_e_seg_kwh": 0.72,
+      "percentage_error": 24.903,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0122",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.03088,
+      "pred_e_seg_kwh": 0.024,
+      "percentage_error": 0.2228,
+      "tier_score": 0.7
+    },
+    {
+      "question_id": "S1_0123",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011401,
+      "pred_e_seg_kwh": 0.096,
+      "percentage_error": 7.4203,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0124",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.030012,
+      "pred_e_seg_kwh": 0.49,
+      "percentage_error": 15.3268,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0125",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.035068,
+      "pred_e_seg_kwh": 0.39,
+      "percentage_error": 10.1213,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0126",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.013,
+      "pred_e_seg_kwh": 0.45,
+      "percentage_error": 33.6154,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0127",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.026262,
+      "pred_e_seg_kwh": 0.23,
+      "percentage_error": 7.7579,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0128",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.015203,
+      "pred_e_seg_kwh": 0.8,
+      "percentage_error": 51.6212,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0129",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011665,
+      "pred_e_seg_kwh": 0.35,
+      "percentage_error": 29.0043,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0130",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.005092,
+      "pred_e_seg_kwh": 0.0,
+      "percentage_error": 1.0,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0131",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.01465,
+      "pred_e_seg_kwh": 0.035,
+      "percentage_error": 1.3891,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0132",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.029333,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 0.0909,
+      "tier_score": 1.0
+    },
+    {
+      "question_id": "S1_0133",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.006445,
+      "pred_e_seg_kwh": 0.035,
+      "percentage_error": 4.4306,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0134",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.018295,
+      "pred_e_seg_kwh": 0.42,
+      "percentage_error": 21.9571,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0135",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.027313,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 3.3935,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0136",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.0084,
+      "pred_e_seg_kwh": 0.38,
+      "percentage_error": 44.2381,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0137",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011637,
+      "pred_e_seg_kwh": 0.72,
+      "percentage_error": 60.8716,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0138",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.024647,
+      "pred_e_seg_kwh": 0.75,
+      "percentage_error": 29.4297,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0139",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.018522,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 5.4788,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0140",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.037388,
+      "pred_e_seg_kwh": 0.096,
+      "percentage_error": 1.5677,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0141",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011937,
+      "pred_e_seg_kwh": 0.79,
+      "percentage_error": 65.1808,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0142",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.019316,
+      "pred_e_seg_kwh": 0.42,
+      "percentage_error": 20.7436,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0143",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.001979,
+      "pred_e_seg_kwh": 0.032,
+      "percentage_error": 15.1698,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0144",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.011052,
+      "pred_e_seg_kwh": 0.05,
+      "percentage_error": 3.5241,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0145",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.008977,
+      "pred_e_seg_kwh": 0.000375,
+      "percentage_error": 0.9582,
+      "tier_score": 0.4
+    },
+    {
+      "question_id": "S1_0146",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.010184,
+      "pred_e_seg_kwh": 0.12,
+      "percentage_error": 10.7832,
+      "tier_score": 0.0
+    },
+    {
+      "question_id": "S1_0147",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.015022,
+      "pred_e_seg_kwh": 0.035,
+      "percentage_error": 1.3299,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0148",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.015172,
+      "pred_e_seg_kwh": 0.075,
+      "percentage_error": 3.9433,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0149",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.060936,
+      "pred_e_seg_kwh": 0.123,
+      "percentage_error": 1.0185,
+      "tier_score": 0.1
+    },
+    {
+      "question_id": "S1_0150",
+      "parsed": true,
+      "gt_e_seg_kwh": 0.008827,
+      "pred_e_seg_kwh": 0.036,
+      "percentage_error": 3.0784,
+      "tier_score": 0.1
+    }
+  ]
+}

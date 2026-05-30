@@ -1,154 +1,132 @@
-# Anonymous Release for the First-Stage EV Technical Benchmark
+# EV-CarbonBench
 
-This repository contains the first-stage benchmark, training configurations, evaluation scripts, and released raw data used in our EV-domain question answering experiments.
+**A Comprehensive Benchmark and Domain Dataset for Assessing LLMs in Electric Bus Energy and Carbon Analysis**
 
-The release is prepared for anonymous peer review. Personal paths, local machine identifiers, and author metadata have been removed.
+*Anonymous release for NeurIPS 2026 Datasets and Benchmarks Track.*
 
-## Repository Layout
+---
 
-```text
-anonymous-ev-benchmark/
-├── data/
-│   ├── benchmark/
-│   ├── dataset_meta/
-│   ├── qa_english/
-│   ├── subject_qa_cleaned/
-│   ├── subject_qa_cleaned_v2/
-│   ├── subject_qa_raw/
-│   └── textbooks/
-├── docs/
-├── scripts/
-├── tests/
-│   └── eval/
-└── train/
-    └── configs/
+## 1. Overview
+
+EV-CarbonBench is a two-stage benchmark for evaluating Large Language Models (LLMs) in the electric-bus energy and carbon-accounting domain.
+
+| Stage | Purpose | Data | Code |
+|---|---|---|---|
+| **Stage 1** | General domain understanding (textbook + QA reasoning) | 30K QA pairs + 209-question benchmark + 3 subject textbooks | [`stage1/`](stage1/) |
+| **Stage 2** | Real-world multimodal carbon accounting | 1,044 EV bus trips + 4,176 geographic images, plus dynamically-generated benchmark questions | [`stage2/`](stage2/) |
+
+> **Stage-2 benchmark is dynamically generated** from the Stage-2 raw data via the code in `stage2/`, so no separate benchmark file is shipped. See the paper, Section 3.3, for the rationale (avoiding test-data contamination in future LLMs).
+
+## 2. Datasets
+
+All datasets are hosted on Kaggle under a single repository:
+
+🔗 **https://www.kaggle.com/datasets/anonevbench26/ev-carbonbench**
+
+Kaggle directory layout:
+
+```
+ev-carbonbench/
+├── stage1/
+│   ├── EV-CarbonData_stage1_30K_QA.json     # 30K supervised QA pairs
+│   └── EV-CarbonBench-stage1-209.json       # 209-question evaluation benchmark
+└── stage2/
+    ├── trip_rows/                            # per-trip telemetry CSVs (10 anonymized buses × ~100 trips)
+    ├── images/{satellite,landuse,roadnet,terrain}/   # 4,176 geographic images
+    ├── splits/                               # train/dev/test trip-id splits
+    └── samples/                              # 5-trip preview for quick reviewer inspection
 ```
 
-## Data Overview
+The dataset is released under **CC-BY-4.0** and ships with a Croissant 1.0 + RAI metadata file (`croissant.json`).
 
-The repository exposes three data layers:
+## 3. Quick Start
 
-1. `data/subject_qa_raw/`
-   Raw subject-level QA files with English file names.
-2. `data/qa_english/`
-   English merged QA files used to construct train/validation/test splits.
-3. `data/textbooks/`
-   Textbook chunk data used for textbook-based retrieval augmentation.
-
-### Subject File Mapping
-
-| English file name | Subject |
-| --- | --- |
-| `thermodynamics_and_energy_systems.json` | Thermodynamics and Energy Systems |
-| `electrochemistry_and_battery_modeling.json` | Electrochemistry and Battery Modeling |
-| `vehicle_dynamics_and_energy_consumption_modeling.json` | Vehicle Dynamics and Energy Consumption Modeling |
-
-## Benchmark Evaluation
-
-The main benchmark file is:
-
-```text
-data/benchmark/benchmark_no_external_data.json
-```
-
-### Vanilla / Zero-CoT / Few-CoT
-
-`benchmark_compare.py` supports multiple prompting modes through `--prompt-style`.
+### 3.1 Clone this repository
 
 ```bash
+git clone https://github.com/anonevcarbon/EV-CarbonBench.git
+cd EV-CarbonBench
+pip install -r requirements.txt
+```
+
+### 3.2 Download data from Kaggle
+
+```bash
+pip install kaggle
+# follow https://www.kaggle.com/docs/api to set up ~/.kaggle/kaggle.json
+
+# Download everything (~1.55 GB)
+kaggle datasets download -d anonevbench26/ev-carbonbench -p ./data --unzip
+```
+
+After unzipping you will have `./data/stage1/...` and `./data/stage2/...` matching the layout above.
+
+### 3.3 Run Stage-1 evaluation
+
+```bash
+cd stage1
 python scripts/benchmark_compare.py \
-  --benchmark-file data/benchmark/benchmark_no_external_data.json \
-  --base-model-path /path/to/base-model \
-  --adapter-path /path/to/lora-adapter \
-  --output-dir outputs/eval_vanilla \
-  --max-new-tokens 128 \
-  --prompt-style baseline
+    --benchmark-file ../data/stage1/EV-CarbonBench-stage1-209.json \
+    --base-model-path /path/to/base-model \
+    --adapter-path /path/to/lora-adapter \
+    --output-dir outputs/eval_baseline \
+    --prompt-style baseline
 ```
 
-Available prompt styles:
+See [`stage1/README.md`](stage1/README.md) for the full list of prompt modes, RAG variants, and training configs.
 
-- `baseline`
-- `cot`
-- `concise-cot`
-- `few-shot-cot`
-
-### QA RAG / Textbook RAG
+### 3.4 Run Stage-2 evaluation
 
 ```bash
-python scripts/benchmark_compare_rag.py \
-  --benchmark-file data/benchmark/benchmark_no_external_data.json \
-  --base-model-path /path/to/base-model \
-  --adapter-path /path/to/lora-adapter \
-  --output-dir outputs/eval_rag_qa \
-  --rag-source qa \
-  --qa-dir data/qa_english \
-  --top-k 3 \
-  --max-new-tokens 128
+cd stage2
+python run_benchmark_v31.py --model <model_name> --modules all \
+    --data-root ../data/stage2
+python aggregate_scores.py --model_name <model_name> \
+    --scores_dir output/<model_name>
 ```
 
-For textbook RAG:
+See [`stage2/README.md`](stage2/README.md) for module breakdown (G1, G2, G3, S1-a, S1-b, S2, S3) and scoring methodology.
 
-```bash
-python scripts/benchmark_compare_rag.py \
-  --benchmark-file data/benchmark/benchmark_no_external_data.json \
-  --base-model-path /path/to/base-model \
-  --adapter-path /path/to/lora-adapter \
-  --output-dir outputs/eval_rag_textbook \
-  --rag-source textbook \
-  --textbook-path data/textbooks/ev_textbooks_pretrain_cleaned.json \
-  --top-k 3 \
-  --max-new-tokens 128
+## 4. Repository Layout
+
+```
+EV-CarbonBench/
+├── README.md                # this file
+├── LICENSE                  # MIT (code) — data license is CC-BY-4.0 on Kaggle
+├── requirements.txt
+├── stage1/                  # general-domain QA + textbook + 209-question bench
+│   ├── README.md            # detailed Stage-1 instructions
+│   ├── scripts/             # benchmark_compare.py, benchmark_compare_rag.py, ...
+│   ├── train/configs/       # qwen25 / glm4 / llama3 / yi15 LoRA configs
+│   └── tests/eval/
+├── stage2/                  # real-world multimodal pipeline
+│   ├── README.md            # Stage-2 instructions
+│   ├── run_benchmark_v31.py
+│   ├── aggregate_scores.py
+│   ├── s1_scoring.py
+│   └── ...
+└── docs/
+    └── DATA.md              # detailed data documentation
 ```
 
-## Training
+## 5. Citation
 
-This repository provides EV-specific training configuration files under `train/configs/`.
-
-Examples:
-
-- `train/configs/qwen25_ev_qa_sft.yaml`
-- `train/configs/glm4_ev_qa_sft.yaml`
-- `train/configs/llama3_ev_qa_sft.yaml`
-- `train/configs/yi15_ev_qa_sft.yaml`
-
-These configuration files assume a LlamaFactory installation that provides `llamafactory-cli`.
-
-Example:
-
-```bash
-llamafactory-cli train train/configs/qwen25_ev_qa_sft.yaml
+```bibtex
+@inproceedings{evcarbonbench2026,
+  title  = {{EV-CarbonBench}: A Comprehensive Benchmark and Domain Dataset
+            for Assessing LLMs in Electric Bus Energy and Carbon Analysis},
+  author = {Anonymous},
+  booktitle = {Advances in Neural Information Processing Systems
+               (NeurIPS) Datasets and Benchmarks Track},
+  year   = {2026}
+}
 ```
 
-## Building English Train/Validation/Test Splits
+## 6. License
 
-The training splits can be generated from the released English QA data:
+- **Code** in this repository: MIT License (see [`LICENSE`](LICENSE)).
+- **Data** on the Kaggle repository: CC-BY-4.0 (see the Kaggle dataset page).
 
-```bash
-python scripts/split_ev_qa_english_dataset.py \
-  --input-dir data/qa_english \
-  --output-dir data/ev_sft_en \
-  --val-ratio 0.05 \
-  --test-ratio 0.05 \
-  --seed 42
-```
+## 7. Anonymous Review
 
-This produces:
-
-- `data/ev_sft_en/ev_en_all_train.json`
-- `data/ev_sft_en/ev_en_all_val.json`
-- `data/ev_sft_en/ev_en_all_test.json`
-
-and a `dataset_info_patch.json` file that can be merged into a local `dataset_info.json`.
-
-## Tests
-
-Run the released evaluation tests with:
-
-```bash
-pytest tests/eval -q
-```
-
-## Notes
-
-- The repository is intentionally minimal and only includes the first-stage benchmark assets needed for anonymous review and reproduction.
-- Training configs use placeholder model paths and output paths. Update them locally before running experiments.
+This repository is prepared for double-blind peer review. All author names, affiliations, local file paths, API keys, and machine identifiers have been removed. Please open an OpenReview discussion for questions during the review period.

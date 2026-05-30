@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "total": 20,
+    "json_parse_rate": 1.0,
+    "field_completeness": 1.0,
+    "module_score": 1.0
+  },
+  "per_question": [
+    {
+      "question_id": "G3a_0001",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0002",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0003",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0004",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0005",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0006",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0007",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0008",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0009",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0010",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0011",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0012",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0013",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0014",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0015",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0016",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0017",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0018",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0019",
+      "parseable": true,
+      "fields_present": 7
+    },
+    {
+      "question_id": "G3a_0020",
+      "parseable": true,
+      "fields_present": 7
+    }
+  ]
+}
