@@ -52,8 +52,8 @@ def clean_chunk(text: str) -> str:
 
 def main():
     parser = argparse.ArgumentParser(description="Clean textbook chunks before QA generation.")
-    parser.add_argument("--input-file", default="data/byd_textbooks_pretrain.json")
-    parser.add_argument("--output-file", default="data/byd_textbooks_pretrain_cleaned.json")
+    parser.add_argument("--input-file", default="data/ev_textbooks_pretrain.json")
+    parser.add_argument("--output-file", default="data/ev_textbooks_pretrain_cleaned.json")
     args = parser.parse_args()
 
     input_file = Path(args.input_file).resolve()

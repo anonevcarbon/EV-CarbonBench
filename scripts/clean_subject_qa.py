@@ -110,8 +110,8 @@ def process_file(input_file: Path, output_file: Path, max_variants_per_answer: i
 
 def main():
     parser = argparse.ArgumentParser(description="Clean QA datasets by removing textbook noise and duplicated answers.")
-    parser.add_argument("--input-dir", default="data/byd_subject_qa", help="Directory containing subject QA json files.")
-    parser.add_argument("--output-dir", default="data/byd_subject_qa_cleaned", help="Directory for cleaned json files.")
+    parser.add_argument("--input-dir", default="data/ev_subject_qa", help="Directory containing subject QA json files.")
+    parser.add_argument("--output-dir", default="data/ev_subject_qa_cleaned", help="Directory for cleaned json files.")
     parser.add_argument("--max-variants-per-answer", type=int, default=3, help="Keep at most N question variants per normalized answer.")
     args = parser.parse_args()
 

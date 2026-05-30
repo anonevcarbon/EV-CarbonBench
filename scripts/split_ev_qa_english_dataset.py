@@ -41,30 +41,30 @@ def split_records(records, val_ratio: float, test_ratio: float, seed: int):
 
 def build_dataset_info_patch(output_dir_name: str) -> dict[str, dict[str, object]]:
     patch = {
-        "byd_en_all_train": {"file_name": f"{output_dir_name}/byd_en_all_train.json", "columns": {"prompt": "input", "response": "output"}},
-        "byd_en_all_val": {"file_name": f"{output_dir_name}/byd_en_all_val.json", "columns": {"prompt": "input", "response": "output"}},
-        "byd_en_all_test": {"file_name": f"{output_dir_name}/byd_en_all_test.json", "columns": {"prompt": "input", "response": "output"}},
+        "ev_en_all_train": {"file_name": f"{output_dir_name}/ev_en_all_train.json", "columns": {"prompt": "input", "response": "output"}},
+        "ev_en_all_val": {"file_name": f"{output_dir_name}/ev_en_all_val.json", "columns": {"prompt": "input", "response": "output"}},
+        "ev_en_all_test": {"file_name": f"{output_dir_name}/ev_en_all_test.json", "columns": {"prompt": "input", "response": "output"}},
     }
     for subject in SUBJECT_FILES:
-        patch[f"byd_en_{subject}_train"] = {
-            "file_name": f"{output_dir_name}/byd_en_{subject}_train.json",
+        patch[f"ev_en_{subject}_train"] = {
+            "file_name": f"{output_dir_name}/ev_en_{subject}_train.json",
             "columns": {"prompt": "input", "response": "output"},
         }
-        patch[f"byd_en_{subject}_val"] = {
-            "file_name": f"{output_dir_name}/byd_en_{subject}_val.json",
+        patch[f"ev_en_{subject}_val"] = {
+            "file_name": f"{output_dir_name}/ev_en_{subject}_val.json",
             "columns": {"prompt": "input", "response": "output"},
         }
-        patch[f"byd_en_{subject}_test"] = {
-            "file_name": f"{output_dir_name}/byd_en_{subject}_test.json",
+        patch[f"ev_en_{subject}_test"] = {
+            "file_name": f"{output_dir_name}/ev_en_{subject}_test.json",
             "columns": {"prompt": "input", "response": "output"},
         }
     return patch
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Split merged English BYD QA datasets into train/val/test.")
+    parser = argparse.ArgumentParser(description="Split merged English EV QA datasets into train/val/test.")
     parser.add_argument("--input-dir", required=True, help="Directory containing thermo/electrochem/vehicle merged English JSON files.")
-    parser.add_argument("--output-dir", default="data/byd_sft_en")
+    parser.add_argument("--output-dir", default="data/ev_sft_en")
     parser.add_argument("--val-ratio", type=float, default=0.05)
     parser.add_argument("--test-ratio", type=float, default=0.05)
     parser.add_argument("--seed", type=int, default=42)
@@ -85,9 +85,9 @@ def main():
         records = load_json(source)
         train, val, test = split_records(records, args.val_ratio, args.test_ratio, args.seed)
 
-        dump_json(output_dir / f"byd_en_{key}_train.json", train)
-        dump_json(output_dir / f"byd_en_{key}_val.json", val)
-        dump_json(output_dir / f"byd_en_{key}_test.json", test)
+        dump_json(output_dir / f"ev_en_{key}_train.json", train)
+        dump_json(output_dir / f"ev_en_{key}_val.json", val)
+        dump_json(output_dir / f"ev_en_{key}_test.json", test)
 
         merged["train"].extend(train)
         merged["val"].extend(val)
@@ -101,9 +101,9 @@ def main():
             "test": len(test),
         }
 
-    dump_json(output_dir / "byd_en_all_train.json", merged["train"])
-    dump_json(output_dir / "byd_en_all_val.json", merged["val"])
-    dump_json(output_dir / "byd_en_all_test.json", merged["test"])
+    dump_json(output_dir / "ev_en_all_train.json", merged["train"])
+    dump_json(output_dir / "ev_en_all_val.json", merged["val"])
+    dump_json(output_dir / "ev_en_all_test.json", merged["test"])
 
     summary["merged"] = {
         "train": len(merged["train"]),

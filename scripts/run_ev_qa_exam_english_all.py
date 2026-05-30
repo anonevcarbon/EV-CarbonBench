@@ -7,7 +7,7 @@ CURRENT_DIR = Path(__file__).resolve().parent
 if str(CURRENT_DIR) not in sys.path:
     sys.path.insert(0, str(CURRENT_DIR))
 
-from rewrite_byd_qa_exam_english import rewrite_subject
+from rewrite_ev_qa_exam_english import rewrite_subject
 
 
 ELECTROCHEM = "\u7535\u5316\u5b66\u4e0e\u7535\u6c60\u5efa\u6a21"

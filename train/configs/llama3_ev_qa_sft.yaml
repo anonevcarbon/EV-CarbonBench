@@ -13,8 +13,8 @@ lora_target: all
 
 ### dataset
 dataset_dir: ./data
-dataset: byd_en_all_train
-eval_dataset: byd_en_all_val
+dataset: ev_en_all_train
+eval_dataset: ev_en_all_val
 template: llama3
 cutoff_len: 1024
 overwrite_cache: true
@@ -22,7 +22,7 @@ preprocessing_num_workers: 16
 dataloader_num_workers: 4
 
 ### output
-output_dir: ./outputs/llama3_byd_qa_lora
+output_dir: ./outputs/llama3_ev_qa_lora
 logging_steps: 10
 save_steps: 500
 eval_steps: 500

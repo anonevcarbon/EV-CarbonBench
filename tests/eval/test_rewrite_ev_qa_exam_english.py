@@ -4,8 +4,8 @@ from pathlib import Path
 from typing import Any
 
 
-SCRIPT_PATH = Path(__file__).resolve().parents[2] / "scripts" / "rewrite_byd_qa_exam_english.py"
-SPEC = importlib.util.spec_from_file_location("rewrite_byd_qa_exam_english", SCRIPT_PATH)
+SCRIPT_PATH = Path(__file__).resolve().parents[2] / "scripts" / "rewrite_ev_qa_exam_english.py"
+SPEC = importlib.util.spec_from_file_location("rewrite_ev_qa_exam_english", SCRIPT_PATH)
 MODULE = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None
 SPEC.loader.exec_module(MODULE)
@@ -18,8 +18,8 @@ rewrite_subject = MODULE.rewrite_subject
 summarize_flags = MODULE.summarize_flags
 validate_rewritten_row = MODULE.validate_rewritten_row
 
-RUN_ALL_PATH = Path(__file__).resolve().parents[2] / "scripts" / "run_byd_qa_exam_english_all.py"
-RUN_ALL_SPEC = importlib.util.spec_from_file_location("run_byd_qa_exam_english_all", RUN_ALL_PATH)
+RUN_ALL_PATH = Path(__file__).resolve().parents[2] / "scripts" / "run_ev_qa_exam_english_all.py"
+RUN_ALL_SPEC = importlib.util.spec_from_file_location("run_ev_qa_exam_english_all", RUN_ALL_PATH)
 RUN_ALL_MODULE = importlib.util.module_from_spec(RUN_ALL_SPEC)
 assert RUN_ALL_SPEC.loader is not None
 RUN_ALL_SPEC.loader.exec_module(RUN_ALL_MODULE)
@@ -31,7 +31,7 @@ VEHICLE = "\u8f66\u8f86\u52a8\u529b\u5b66\u4e0e\u80fd\u8017\u5efa\u6a21"
 
 
 def test_terms_file_contains_required_entries():
-    terms = json.loads(Path("data/dataset_meta/byd_exam_english_terms.json").read_text(encoding="utf-8"))
+    terms = json.loads(Path("data/dataset_meta/ev_exam_english_terms.json").read_text(encoding="utf-8"))
     assert terms["SOC"] == "state of charge (SOC)"
     assert terms["SOH"] == "state of health (SOH)"
     assert terms["OCV"] == "open-circuit voltage (OCV)"

@@ -1,5 +1,5 @@
 ### model
-model_name_or_path: /path/to/models/Yi-1.5-9B-Chat
+model_name_or_path: /path/to/models/Qwen2.5-7B-Instruct
 trust_remote_code: true
 
 ### method
@@ -13,16 +13,16 @@ lora_target: all
 
 ### dataset
 dataset_dir: ./data
-dataset: byd_en_all_train
-eval_dataset: byd_en_all_val
-template: yi
+dataset: ev_en_all_train
+eval_dataset: ev_en_all_val
+template: qwen
 cutoff_len: 1024
 overwrite_cache: true
 preprocessing_num_workers: 16
 dataloader_num_workers: 4
 
 ### output
-output_dir: ./outputs/yi15_byd_qa_lora
+output_dir: ./outputs/qwen25_ev_qa_lora
 logging_steps: 10
 save_steps: 500
 eval_steps: 500

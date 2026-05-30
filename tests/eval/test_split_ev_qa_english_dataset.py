@@ -3,8 +3,8 @@ import json
 from pathlib import Path
 
 
-SCRIPT_PATH = Path(__file__).resolve().parents[2] / "scripts" / "split_byd_qa_english_dataset.py"
-SPEC = importlib.util.spec_from_file_location("split_byd_qa_english_dataset", SCRIPT_PATH)
+SCRIPT_PATH = Path(__file__).resolve().parents[2] / "scripts" / "split_ev_qa_english_dataset.py"
+SPEC = importlib.util.spec_from_file_location("split_ev_qa_english_dataset", SCRIPT_PATH)
 MODULE = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None
 SPEC.loader.exec_module(MODULE)
@@ -25,17 +25,17 @@ def test_split_records_preserves_total_count():
 
 
 def test_build_dataset_info_patch_uses_english_output_dir():
-    patch = build_dataset_info_patch("byd_sft_en")
+    patch = build_dataset_info_patch("ev_sft_en")
 
-    assert patch["byd_en_all_train"]["file_name"] == "byd_sft_en/byd_en_all_train.json"
-    assert patch["byd_en_thermo_val"]["columns"] == {"prompt": "input", "response": "output"}
+    assert patch["ev_en_all_train"]["file_name"] == "ev_sft_en/ev_en_all_train.json"
+    assert patch["ev_en_thermo_val"]["columns"] == {"prompt": "input", "response": "output"}
 
 
 def test_dataset_info_patch_is_json_serializable(tmp_path):
     path = tmp_path / "dataset_info_patch.json"
-    patch = build_dataset_info_patch("byd_sft_en")
+    patch = build_dataset_info_patch("ev_sft_en")
 
     path.write_text(json.dumps(patch, ensure_ascii=False, indent=2), encoding="utf-8")
 
     loaded = json.loads(path.read_text(encoding="utf-8"))
-    assert loaded["byd_en_vehicle_test"]["file_name"] == "byd_sft_en/byd_en_vehicle_test.json"
+    assert loaded["ev_en_vehicle_test"]["file_name"] == "ev_sft_en/ev_en_vehicle_test.json"

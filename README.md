@@ -7,7 +7,7 @@ The release is prepared for anonymous peer review. Personal paths, local machine
 ## Repository Layout
 
 ```text
-anonymous-byd-benchmark/
+anonymous-ev-benchmark/
 ├── data/
 │   ├── benchmark/
 │   ├── dataset_meta/
@@ -95,28 +95,28 @@ python scripts/benchmark_compare_rag.py \
   --adapter-path /path/to/lora-adapter \
   --output-dir outputs/eval_rag_textbook \
   --rag-source textbook \
-  --textbook-path data/textbooks/byd_textbooks_pretrain_cleaned.json \
+  --textbook-path data/textbooks/ev_textbooks_pretrain_cleaned.json \
   --top-k 3 \
   --max-new-tokens 128
 ```
 
 ## Training
 
-This repository provides BYD-specific training configuration files under `train/configs/`.
+This repository provides EV-specific training configuration files under `train/configs/`.
 
 Examples:
 
-- `train/configs/qwen25_byd_qa_sft.yaml`
-- `train/configs/glm4_byd_qa_sft.yaml`
-- `train/configs/llama3_byd_qa_sft.yaml`
-- `train/configs/yi15_byd_qa_sft.yaml`
+- `train/configs/qwen25_ev_qa_sft.yaml`
+- `train/configs/glm4_ev_qa_sft.yaml`
+- `train/configs/llama3_ev_qa_sft.yaml`
+- `train/configs/yi15_ev_qa_sft.yaml`
 
 These configuration files assume a LlamaFactory installation that provides `llamafactory-cli`.
 
 Example:
 
 ```bash
-llamafactory-cli train train/configs/qwen25_byd_qa_sft.yaml
+llamafactory-cli train train/configs/qwen25_ev_qa_sft.yaml
 ```
 
 ## Building English Train/Validation/Test Splits
@@ -124,9 +124,9 @@ llamafactory-cli train train/configs/qwen25_byd_qa_sft.yaml
 The training splits can be generated from the released English QA data:
 
 ```bash
-python scripts/split_byd_qa_english_dataset.py \
+python scripts/split_ev_qa_english_dataset.py \
   --input-dir data/qa_english \
-  --output-dir data/byd_sft_en \
+  --output-dir data/ev_sft_en \
   --val-ratio 0.05 \
   --test-ratio 0.05 \
   --seed 42
@@ -134,9 +134,9 @@ python scripts/split_byd_qa_english_dataset.py \
 
 This produces:
 
-- `data/byd_sft_en/byd_en_all_train.json`
-- `data/byd_sft_en/byd_en_all_val.json`
-- `data/byd_sft_en/byd_en_all_test.json`
+- `data/ev_sft_en/ev_en_all_train.json`
+- `data/ev_sft_en/ev_en_all_val.json`
+- `data/ev_sft_en/ev_en_all_test.json`
 
 and a `dataset_info_patch.json` file that can be merged into a local `dataset_info.json`.
 
