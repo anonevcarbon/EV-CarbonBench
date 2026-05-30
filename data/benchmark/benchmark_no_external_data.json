@@ -1,0 +1,3383 @@
+[
+  {
+    "id": 1,
+    "source_question_number": 10,
+    "question": "Which of the following statement(s) is/are true regarding the ESC cell model? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "It describes state-of-charge-dependent open-circuit voltage, ohmic and diffusion voltages, and hysteresis.",
+      "B": "It comprises two coupled equations in a (nonlinear) \"state-space\" form.",
+      "C": "With appropriate parameter values, it can describe the Rint model and the Thévenin model and can closely approximate the Randles model.",
+      "D": "With appropriate parameter values, it can describe the input/output (current/voltage) dynamics of a lithium-ion cell with arbitrarily small error."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "topic": "battery_modeling",
+    "subtopic": "ESC_model"
+  },
+  {
+    "id": 2,
+    "source_question_number": 10,
+    "question": "Which of the following are halogens? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Chlorine",
+      "B": "Bromine",
+      "C": "Fluorine",
+      "D": "Lithium",
+      "E": "Sodium",
+      "F": "Potassium"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "topic": "chemistry",
+    "subtopic": "halogens"
+  },
+  {
+    "id": 3,
+    "source_question_number": 9,
+    "question": "Which of the following statement(s) regarding hysteresis are true? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "During a long interval where a cell is being charged, its hysteresis voltage becomes more and more negative.",
+      "B": "During a long interval where a cell is being charged, its hysteresis voltage becomes more and more positive.",
+      "C": "Hysteresis voltage and diffusion voltage are basically the same thing, and cannot be distinguished by experiment.",
+      "D": "If a cell is allowed to rest (i(t)=0) for a long time, the hysteresis voltage will decay toward zero."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "battery_modeling",
+    "subtopic": "hysteresis"
+  },
+  {
+    "id": 4,
+    "source_question_number": 8,
+    "question": "When a battery cell is being charged, you observe that charging power appears to be constant for a period of time while voltage is increasing, and then the magnitude of charging power decreases until it is essentially zero while voltage is kept constant. Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "This battery cell has undergone a constant-current constant-voltage charge profile.",
+      "B": "This type of charging profile is used to ensure that manufacturer-specified voltage limits are not violated, in order to promote safety.",
+      "C": "The battery cell has undergone a constant-power constant-voltage charge profile.",
+      "D": "The battery cell is fully charged after the first period of time, when voltage has reached its maximum value.",
+      "E": "The battery cell's state-of-charge increases over the entire interval."
+    },
+    "answer": [
+      "B",
+      "C",
+      "E"
+    ],
+    "topic": "battery_charging",
+    "subtopic": "charge_profiles"
+  },
+  {
+    "id": 5,
+    "source_question_number": 9,
+    "question": "Consider an electrochemical cell where the negative electrode is zinc (Zn) and the positive electrode is copper (Cu). What would be the standard potential of this cell? (Enter one digit to the right of the decimal point.)",
+    "type": "numeric",
+    "options": null,
+    "answer": "1.1",
+    "topic": "electrochemistry",
+    "subtopic": "standard_potential"
+  },
+  {
+    "id": 6,
+    "source_question_number": 8,
+    "question": "In the simple hysteresis model presented this week, what is the function of the gamma (γ) parameter?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It describes the rate at which the dynamic hysteresis state moves from one side of the major hysteresis branch to the other as state-of-charge changes.",
+      "B": "It describes the sign of the most recent non-negligible value of cell electrical current.",
+      "C": "It describes the maximum value of dynamic hysteresis voltage at the present state-of-charge.",
+      "D": "It describes the magnitude of instantaneous hysteresis voltage at the present state-of-charge."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "battery_modeling",
+    "subtopic": "hysteresis_model"
+  },
+  {
+    "id": 7,
+    "source_question_number": 6,
+    "question": "When an electrochemical cell is being discharged, which cell component gives up electrons to the external circuit?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The negative electrode",
+      "B": "The positive electrode",
+      "C": "The electrolyte",
+      "D": "The separator",
+      "E": "The current collectors"
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "electrochemistry",
+    "subtopic": "cell_discharge"
+  },
+  {
+    "id": 8,
+    "source_question_number": 7,
+    "question": "Which of the following statements is true?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "During discharge, anions move through the electrolyte toward the negative electrode.",
+      "B": "During discharge, cations move through the electrolyte toward the negative electrode.",
+      "C": "During discharge, the positive electrode provides electrons to the external circuit.",
+      "D": "During charge, the negative electrode is oxidized.",
+      "E": "During discharge, the separator prevents ions in the electrolyte from flowing from one electrode region to the other."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "electrochemistry",
+    "subtopic": "ion_movement"
+  },
+  {
+    "id": 9,
+    "source_question_number": 5,
+    "question": "Consider the continuous-time state-space system modeled as ẋ(t)=-4x(t)+3u(t), y(t)=2x(t)+1.5u(t). We wish to convert this to a discrete-time state-space model x[k+1]=a_d*x[k]+b_d*u[k], y[k]=c_d*x[k]+d_d*u[k]. Assume that the sample period Δt=1s. What is the value of c_d? Round your answer to two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "2.00",
+    "topic": "control_systems",
+    "subtopic": "state_space_discretization"
+  },
+  {
+    "id": 10,
+    "source_question_number": 4,
+    "question": "Consider the continuous-time state-space system modeled as ẋ(t)=-3x(t)+2u(t), y(t)=0.8x(t)+0.5u(t). We wish to convert this to a discrete-time state-space model x[k+1]=a_d*x[k]+b_d*u[k], y[k]=c_d*x[k]+d_d*u[k]. Assume that the sample period Δt=1s. What is the value of a_d? Round your answer to two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.05",
+    "topic": "control_systems",
+    "subtopic": "state_space_discretization"
+  },
+  {
+    "id": 11,
+    "source_question_number": 1,
+    "question": "Which of the following are examples of automotive embedded systems? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The manual hand brake",
+      "B": "The traction-control system",
+      "C": "The engine controller",
+      "D": "The air-bag controller",
+      "E": "The stability-control system"
+    },
+    "answer": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "topic": "embedded_systems",
+    "subtopic": "automotive"
+  },
+  {
+    "id": 12,
+    "source_question_number": 2,
+    "question": "Which of the following is usually not a function performed by a battery management system (BMS)?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Control the battery-pack charger",
+      "B": "Maintain the battery in a state in which it can fulfill its functional design requirements",
+      "C": "Protect the safety of the human operator of the battery-powered application",
+      "D": "Enforcing the maximum power an application can draw from the battery pack",
+      "E": "Protect the cells of the battery pack from damage"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "BMS",
+    "subtopic": "functions"
+  },
+  {
+    "id": 13,
+    "source_question_number": 3,
+    "question": "What is the difference between the Randles equivalent-circuit model and the Thévenin equivalent-circuit model?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The Randles model is derived based on a physical understanding of the electrochemical processes occurring in the cell whereas the Thévenin model was derived based on modeling observed phenomena.",
+      "B": "The Randles model includes resistors and capacitors to model time constants in cell dynamics whereas the Thévenin model does not.",
+      "C": "The Randles model describes the effect of electrolyte resistance on cell voltage whereas the Thévenin model does not.",
+      "D": "The Randles model describes the effect of a double-layer capacitance on cell voltage whereas the Thévenin model does not."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "battery_modeling",
+    "subtopic": "equivalent_circuit_models"
+  },
+  {
+    "id": 14,
+    "source_question_number": 1,
+    "question": "Consider the following experiment: A lithium-ion cell having total capacity of 5Ah is first fully charged. Then, 2Ah of charge is removed. What is the state of charge of the cell at the conclusion of this experiment (express your answer as a decimal number between 0 and 1)?",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.6",
+    "topic": "battery_fundamentals",
+    "subtopic": "state_of_charge"
+  },
+  {
+    "id": 15,
+    "source_question_number": 2,
+    "question": "What is the difference between the Thévenin equivalent-circuit model versus the Rint equivalent-circuit model?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The Rint model is the same as the Thévenin model, except that the Rint model adds series resistor-capacitor sub-circuit(s) to model diffusion voltage.",
+      "B": "The Thévenin model is the same as the Rint model, except that the Thévenin model adds parallel resistor-capacitor sub-circuit(s) to model diffusion voltage.",
+      "C": "The Thévenin model is the same as the Rint model, except that the Thévenin model adds series resistor-capacitor sub-circuit(s) to model diffusion voltage.",
+      "D": "The Rint model is the same as the Thévenin model, except that the Rint model adds parallel resistor-capacitor sub-circuit(s) to model diffusion voltage."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "battery_modeling",
+    "subtopic": "equivalent_circuit_models"
+  },
+  {
+    "id": 17,
+    "source_question_number": 9,
+    "question": "The negative-electrode current collector is usually made from a metal foil of which element?",
+    "type": "short_answer",
+    "options": null,
+    "answer": "copper",
+    "topic": "battery_fundamentals",
+    "subtopic": "cell_components"
+  },
+  {
+    "id": 18,
+    "source_question_number": 10,
+    "question": "Which of the elements in the following list is more abundant than the others, according to the U.S. Geological Survey?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Cadmium",
+      "B": "Nickel",
+      "C": "Lead",
+      "D": "Lithium"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "chemistry",
+    "subtopic": "element_abundance"
+  },
+  {
+    "id": 19,
+    "source_question_number": 1,
+    "question": "Why is it important to use a 4-wire or Kelvin connection when collecting cell-test data in the laboratory?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "So that the measured voltage is the true terminal voltage and does not include voltage drop over the current-carrying wires.",
+      "B": "Because there is a limit to how much current each wire can carry, and it is possible to carry more current if we use four wires than if we use two.",
+      "C": "If we use four wires instead of two, the wires can be thinner and therefore less expensive.",
+      "D": "It is easier to find commercial connectors for attaching four measurement/sense wires to a cell than it is for attaching two."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "battery_testing",
+    "subtopic": "measurement_techniques"
+  },
+  {
+    "id": 20,
+    "source_question_number": 8,
+    "question": "Suppose that we have measured and processed OCV Test-Script results for a particular cell and find that the approximate open-circuit voltage of the cell at 40% SOC and 15°C = 3.85V, and that the approximate open-circuit voltage of the cell at 40% SOC and 40°C = 3.83V. What is the value of OCVrel at 40% SOC (in millivolts)? Please enter one digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "-0.8",
+    "topic": "battery_modeling",
+    "subtopic": "open_circuit_voltage"
+  },
+  {
+    "id": 21,
+    "source_question_number": 7,
+    "question": "Which of the following statements are true regarding a comparison between NMC and LCO? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Replacing some cobalt with manganese increases toxicity.",
+      "B": "Replacing some cobalt with nickel increases cell safety.",
+      "C": "Replacing some cobalt with nickel increases cell voltage.",
+      "D": "Replacing some cobalt with manganese decreases cost."
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "topic": "battery_materials",
+    "subtopic": "cathode_materials"
+  },
+  {
+    "id": 22,
+    "source_question_number": 8,
+    "question": "What are some key properties that must be satisfied by an electrolyte for a lithium-ion cell? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "It must be able to withstand voltages in excess of 3V without breaking down.",
+      "B": "It must be aqueous.",
+      "C": "It must conduct ions with little resistance but be an electronic insulator.",
+      "D": "It must comprise a solvent plus a lithium-based salt."
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "topic": "battery_materials",
+    "subtopic": "electrolyte"
+  },
+  {
+    "id": 23,
+    "source_question_number": 7,
+    "question": "What are causes of the \"missing-data challenge\" that this lesson attempts to address? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The constant-current charge in Step 6 in OCV Test Script #3 does not charge the cell fully to 100% SOC.",
+      "B": "The battery-cell cycler software encounters real-time conflicts when sampling data and misses measuring important data points.",
+      "C": "Parts of the data recorded by the battery-cell cycler software cannot be converted into Octave or MATLAB format for processing.",
+      "D": "The constant-current discharge in Step 2 in OCV Test Script #1 does not discharge the cell fully to 0% SOC."
+    },
+    "answer": [
+      "A",
+      "D"
+    ],
+    "topic": "battery_testing",
+    "subtopic": "OCV_test"
+  },
+  {
+    "id": 24,
+    "source_question_number": 5,
+    "question": "Which of the following statements is true regarding cells having lithium titanate oxide (Li₄Ti₅O₁₂, \"LTO\") negative electrodes?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "LTO cells tend to have short lifetimes when compared with lithium-ion cells having different negative-electrode materials.",
+      "B": "LTO cells have lower per-cell open-circuit voltage than lithium-ion cells having different negative-electrode materials.",
+      "C": "LTO cells are inexpensive to manufacture compared with lithium-ion cells having different negative-electrode materials.",
+      "D": "LTO cells have higher energy density than lithium-ion cells having different negative-electrode materials."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "battery_materials",
+    "subtopic": "anode_materials"
+  },
+  {
+    "id": 25,
+    "source_question_number": 6,
+    "question": "Which of the following are \"cubic-spinel\" positive-electrode materials? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Lithium cobalt oxide (LCO)",
+      "B": "Lithium nickel manganese cobalt oxide (NMC)",
+      "C": "Lithium nickel cobalt aluminum oxide (NCA)",
+      "D": "Lithium iron phosphate (LFP)",
+      "E": "Lithium manganese oxide (LMO)"
+    },
+    "answer": [
+      "E"
+    ],
+    "topic": "battery_materials",
+    "subtopic": "cathode_materials"
+  },
+  {
+    "id": 27,
+    "source_question_number": 3,
+    "question": "When charging a lithium-ion cell, which of the following are true? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Li⁺ cations diffuse through the electrolyte from high-concentration regions to low-concentration regions.",
+      "B": "Lithium diffuses from the center of a negative-electrode particle toward its surface.",
+      "C": "Lithium at the surface of positive-electrode particles give up electrons and enter the electrolyte as Li⁺ cations.",
+      "D": "Lithium diffuses from the center of a positive-electrode particle toward its surface.",
+      "E": "Lithium at the surface of negative-electrode particles give up electrons and enter the electrolyte as Li⁺ cations."
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "topic": "electrochemistry",
+    "subtopic": "charging_process"
+  },
+  {
+    "id": 28,
+    "source_question_number": 4,
+    "question": "Which of the following is not a good candidate material to use in a lithium-ion negative electrode?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Graphite",
+      "B": "Hard carbon",
+      "C": "Lithium titanate oxide (LTO)",
+      "D": "Silicon",
+      "E": "Lithium cobalt oxide (LCO)"
+    },
+    "answer": [
+      "E"
+    ],
+    "topic": "battery_materials",
+    "subtopic": "anode_materials"
+  },
+  {
+    "id": 30,
+    "source_question_number": 1,
+    "question": "Which of the following is true?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "For a given storage capacity, lower specific energy cells are lighter.",
+      "B": "For a given storage capacity, higher energy density cells are larger.",
+      "C": "For a given volume, higher energy density stores more energy.",
+      "D": "For a given weight, lower specific energy stores more energy."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "battery_fundamentals",
+    "subtopic": "energy_density"
+  },
+  {
+    "id": 31,
+    "source_question_number": 2,
+    "question": "Which of the following statements are true concerning intercalation compounds? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Lithium moves automatically from high-concentration regions of the compound to low-concentration regions of the compound via diffusion.",
+      "B": "When Li⁺ enters the compound, the compound also must have an ability to accept compensating electrons from the external circuit.",
+      "C": "Lithium forms a strong chemical bond with the compound when it intercalates into its crystal structure.",
+      "D": "The compound must have an open crystal structure, allowing insertion or extraction of lithium ions in the vacant spaces."
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "topic": "electrochemistry",
+    "subtopic": "intercalation"
+  },
+  {
+    "id": 33,
+    "source_question_number": 3,
+    "question": "What is the purpose of the optional \"dithering\" profile(s) at the end of OCV Test Scripts #2 and #4?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Dithering is a term that recognizes that there is experimental error in our measurements and we cannot be decisive regarding a precise open-circuit voltage relationship.",
+      "B": "To attempt to eliminate hysteresis to the greatest extent possible such that the desired setpoints of 0% SOC and 100% SOC are achieved.",
+      "C": "Adding white noise helps to eliminate distortion of low-amplitude signals.",
+      "D": "It demagnetizes the cell, allowing a more precise computation of the cell's open-circuit-voltage relationship."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "battery_testing",
+    "subtopic": "OCV_test"
+  },
+  {
+    "id": 34,
+    "source_question_number": 2,
+    "question": "Which of the OCV test scripts are always performed at the test temperature, which may be different from 25°C? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "OCV Test Script #1, which discharges the cell from 100% SOC down to a terminal voltage of v_min at a C/30 rate.",
+      "B": "OCV Test Script #2, which brings the cell to 0% SOC after the C/30 discharge.",
+      "C": "OCV Test Script #3, which charges the cell from 0% SOC up to a terminal voltage of v_max at a C/30 rate.",
+      "D": "OCV Test Script #4, which brings the cell to 100% SOC after the C/30 charge."
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "topic": "battery_testing",
+    "subtopic": "OCV_test"
+  },
+  {
+    "id": 35,
+    "source_question_number": 10,
+    "question": "When connecting a battery pack to its load, which of the following sequences is listed in the correct order?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "1) Connect one battery terminal to the load; 2) Connect the same battery terminal to the load through the precharge circuit; 3) Connect the second battery terminal to the load; 4) Disconnect the precharge circuit.",
+      "B": "1) Connect one battery terminal to the load; 2) Connect the second battery terminal to the load; 3) Connect the other battery terminal to the load through the precharge circuit; 4) Disconnect the precharge circuit.",
+      "C": "1) Connect one battery terminal to the load through the precharge circuit; 2) Connect the same battery terminal to the load; 3) Disconnect the precharge circuit; 4) Connect the second battery terminal to the load.",
+      "D": "1) Connect one battery terminal to the load; 2) Connect the other battery terminal to the load through the precharge circuit; 3) Connect the second battery terminal to the load; 4) Disconnect the precharge circuit."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "BMS",
+    "subtopic": "precharge_circuit"
+  },
+  {
+    "id": 36,
+    "source_question_number": 9,
+    "question": "What is the primary advantage to using a current-sensor shunt instead of a Hall-effect sensor?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Shunts have no measurement offset at zero current, so are good to avoid drift in coulomb counting.",
+      "B": "The shunt-sensor voltage can be measured directly by the battery-management system without specially designed circuitry.",
+      "C": "Current-shunt sensors are electrically isolated from the battery pack, so no special isolation circuitry is needed.",
+      "D": "Shunt measurements are not affected by temperature, and so it is simple to use shunts for battery systems that must operate over wide temperature ranges."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "BMS",
+    "subtopic": "current_sensing"
+  },
+  {
+    "id": 37,
+    "source_question_number": 7,
+    "question": "Consider an NTC thermistor having R₀=100kΩ, T₀=25°C, and β=4282 connected in a voltage divider circuit with R₁=100kΩ and v=5V. If we measure v_therm=2V, what is the temperature of the thermistor (in °C)? Round your answer to the nearest °C.",
+    "type": "numeric",
+    "options": null,
+    "answer": "34",
+    "topic": "BMS",
+    "subtopic": "temperature_sensing"
+  },
+  {
+    "id": 38,
+    "source_question_number": 8,
+    "question": "Consider a 0.1mΩ current-sensor shunt, connected via an amplifier with gain factor of 200 to an analog-to-digital converter. If the measured voltage is 4V, what amount of electrical current is passing through the shunt (in A)? Round your answer to the nearest A.",
+    "type": "numeric",
+    "options": null,
+    "answer": "200",
+    "topic": "BMS",
+    "subtopic": "current_sensing"
+  },
+  {
+    "id": 39,
+    "source_question_number": 4,
+    "question": "If an analog-to-digital converter has an input range of 0V through 5V, and has 12 bits of precision, what is the resolution of the converter (in mV)? Round your answer to the nearest mV.",
+    "type": "numeric",
+    "options": null,
+    "answer": "1",
+    "topic": "BMS",
+    "subtopic": "ADC"
+  },
+  {
+    "id": 40,
+    "source_question_number": 5,
+    "question": "If an analog-to-digital converter has an input range of 0V through 5V, has 10 bits of precision, what is the maximum quantization error possible for the converter (in mV)? Round your answer to the nearest mV.",
+    "type": "numeric",
+    "options": null,
+    "answer": "2",
+    "topic": "BMS",
+    "subtopic": "ADC"
+  },
+  {
+    "id": 41,
+    "source_question_number": 1,
+    "question": "What is the nominal energy capacity (in Wh) of a 2P80S battery pack built from lithium-ion cells each having nominal capacity of 15Ah, nominal voltage of 3.8V, and present current-carrying capability of 15A?",
+    "type": "numeric",
+    "options": null,
+    "answer": "9120",
+    "topic": "battery_pack_design",
+    "subtopic": "energy_capacity"
+  },
+  {
+    "id": 42,
+    "source_question_number": 2,
+    "question": "In a 8P100S battery pack built using parallel-cell modules (PCMs), how many cells are there in each module?",
+    "type": "numeric",
+    "options": null,
+    "answer": "8",
+    "topic": "battery_pack_design",
+    "subtopic": "pack_configuration"
+  },
+  {
+    "id": 43,
+    "source_question_number": 3,
+    "question": "In a master/slave BMS design, which of the following are usually functions performed by the master? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Communicate with the BMS slaves",
+      "B": "Communicate with host-application controller",
+      "C": "Monitor battery-pack electrical current and isolation (ground-fault detection)",
+      "D": "Control the contactors that connect the battery to the load",
+      "E": "Control the battery-pack thermal-management system"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "topic": "BMS",
+    "subtopic": "master_slave_design"
+  },
+  {
+    "id": 44,
+    "source_question_number": 9,
+    "question": "A battery is built from four series-connected lithium-ion battery cells, where each cell has operational voltage limits v_min=2.0V and v_max=4.15V. If the present signed charge current limits of the four cells, computed via the HPPC approach, are {-95A,-91A,-93A,-92A}, what is the overall battery-pack absolute charge power capability (in W)? Round your answer to the nearest W and report a positive number.",
+    "type": "numeric",
+    "options": null,
+    "answer": "1511",
+    "topic": "BMS",
+    "subtopic": "power_capability"
+  },
+  {
+    "id": 45,
+    "source_question_number": 11,
+    "question": "Consider a two-cell series-connected battery pack where cell states of charge are z₁=0.52 and z₂=0.49 and where the cells have total charge capacity Q₁=25Ah and Q₂=24Ah. If z_min=0.1, and the cells can be considered to have constant OCV of 3.7V, what is the total battery discharge energy for this battery pack (in Wh)? Round your answer to the nearest Wh.",
+    "type": "numeric",
+    "options": null,
+    "answer": "69",
+    "topic": "BMS",
+    "subtopic": "energy_estimation"
+  },
+  {
+    "id": 46,
+    "source_question_number": 12,
+    "question": "Which of the following estimates attempts to estimate present capacity fade and/or power fade of the battery-pack cells?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "State of life (SOL)",
+      "B": "State of health (SOH)",
+      "C": "State of power (SOP)",
+      "D": "State of charge (SOC)"
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "BMS",
+    "subtopic": "state_estimation"
+  },
+  {
+    "id": 47,
+    "source_question_number": 9,
+    "question": "A battery is built from four series-connected lithium-ion battery cells, where each cell has operational voltage limits v_min=2.0V and v_max=4.15V. If the present discharge current limits of the four cells, computed via the HPPC approach, are {75A,72A,73A,72A}, what is the overall battery-pack absolute discharge power capability (in W)? Round your answer to the nearest W and report a positive number.",
+    "type": "numeric",
+    "options": null,
+    "answer": "576",
+    "topic": "BMS",
+    "subtopic": "power_capability"
+  },
+  {
+    "id": 48,
+    "source_question_number": 10,
+    "question": "Consider a two-cell series-connected battery pack where cell states of charge are z₁=0.52 and z₂=0.49 and where the cells have total charge capacity Q₁=25Ah and Q₂=24Ah. If z_min=0.1, what is z_low for this battery pack (in percent)? Round your answer to the nearest percent.",
+    "type": "numeric",
+    "options": null,
+    "answer": "15",
+    "topic": "BMS",
+    "subtopic": "state_estimation"
+  },
+  {
+    "id": 49,
+    "source_question_number": 6,
+    "question": "Consider a cell having nominal voltage V_nom=3.8V and total charge capacity Q=25Ah. If the BMS is designed to keep the cell's state of charge between 5% and 95%, and if the cell's present state of charge is 80%, what approximate remaining total energy in the cell (in Wh)? Round your answer to the nearest Wh.",
+    "type": "numeric",
+    "options": null,
+    "answer": "71",
+    "topic": "BMS",
+    "subtopic": "energy_estimation"
+  },
+  {
+    "id": 50,
+    "source_question_number": 7,
+    "question": "Consider the HPPC test for ΔT=10s and I_chg=I_dis=20A. If the cell voltages at times {0,10⁺,20⁻,30⁻,30⁺,40⁻,50} seconds are {3.8,3.44,3.42,3.79,4.15,4.19,3.81}, what is the HPPC discharge resistance R_dis,ΔT of this cell (in mΩ)? Round your answer to the nearest mΩ.",
+    "type": "numeric",
+    "options": null,
+    "answer": "19",
+    "topic": "BMS",
+    "subtopic": "HPPC_test"
+  },
+  {
+    "id": 51,
+    "source_question_number": 8,
+    "question": "Consider a cell having open-circuit voltage of 3.9V at its present state of charge, operational voltage limits of V_min=2.5V and V_max=4.2V, HPPC resistances R_chg,ΔT=0.005Ω and R_dis,ΔT=0.004Ω. What amount of discharge power (in W) does the HPPC method predict? Round your answer to the nearest W, and report a positive number.",
+    "type": "numeric",
+    "options": null,
+    "answer": "875",
+    "topic": "BMS",
+    "subtopic": "power_estimation"
+  },
+  {
+    "id": 52,
+    "source_question_number": 4,
+    "question": "Suppose that a lithium-ion cell having total charge capacity Q=10Ah is discharged at a rate of 2A for 30min. What is the net change in the cell's state of charge (in percent)? Round to the nearest percent. Hint: I am looking for a signed quantity.",
+    "type": "numeric",
+    "options": null,
+    "answer": "-10",
+    "topic": "battery_fundamentals",
+    "subtopic": "state_of_charge"
+  },
+  {
+    "id": 53,
+    "source_question_number": 5,
+    "question": "Consider the battery pack where one cell has state-of-charge of 0% and the other cell has state-of-charge of 100%. Which of the following statements is most accurate regarding the battery pack's state of charge?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Battery pack state of charge is ill-defined, and the term should never be used.",
+      "B": "Battery pack state of charge is 100% because we cannot charge the cell having state of charge of 100%.",
+      "C": "Battery pack state of charge is 0% because we cannot discharge the battery pack without damaging the cell having state of charge of 0%.",
+      "D": "Battery pack state of charge should be the average of the two cell states of charge (i.e., 50%)."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "BMS",
+    "subtopic": "pack_SOC"
+  },
+  {
+    "id": 54,
+    "source_question_number": 1,
+    "question": "Which of the following detection mechanisms could protect a battery pack from overcurrent? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Contactor",
+      "B": "Thermal fuse",
+      "C": "Resettable fuse",
+      "D": "Electronic protection"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "topic": "BMS",
+    "subtopic": "protection"
+  },
+  {
+    "id": 55,
+    "source_question_number": 2,
+    "question": "Suppose that a small passenger vehicle expends energy at a rate of 220Wh/mile while driving. If this vehicle's battery pack is charged at a 6.6kW rate, what is the rate of range added to the battery in \"miles (of range) per hour\"? Round your answer to the nearest \"mph\".",
+    "type": "numeric",
+    "options": null,
+    "answer": "30",
+    "topic": "electric_vehicles",
+    "subtopic": "charging_rate"
+  },
+  {
+    "id": 56,
+    "source_question_number": 3,
+    "question": "Suppose that a positive-electrode material has θ_pos_0%=0.99 and θ_pos_100%=0.49. If θ_pos_k=0.59, what is the present cell state-of-charge (in percent)? Round to the nearest percent.",
+    "type": "numeric",
+    "options": null,
+    "answer": "80",
+    "topic": "battery_fundamentals",
+    "subtopic": "state_of_charge"
+  },
+  {
+    "id": 57,
+    "source_question_number": 5,
+    "question": "What is the correct order of operations for electrode fabrication?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "1) Metal foils are unrolled 2) Slurry of electrode solid materials deposited on foils 3) The electrode is calendered 4) Dryers evaporate solvents 5) Foils re-reeled in preparation for next steps",
+      "B": "1) Metal foils are unrolled 2) Slurry of electrode solid materials deposited on foils 3) The electrode is calendered 4) Dryers evaporate solvents 5) Foils are slit to desired final widths",
+      "C": "1) Metal foils are unrolled 2) Foils are slit to desired final widths 3) Slurry of electrode solid materials deposited on foils 4) Dryers evaporate solvents 5) Foils re-reeled in preparation for next steps",
+      "D": "1) Metal foils are unrolled 2) Slurry of electrode solid materials deposited on foils 3) Dryers evaporate solvents 4) The electrode is calendered 5) Foils are slit to desired final widths"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "electrode_fabrication"
+  },
+  {
+    "id": 58,
+    "source_question_number": 3,
+    "question": "The slurry that is coated onto the current-collector foils comprises which of the following? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Binders",
+      "B": "Solvent",
+      "C": "Conductive additives",
+      "D": "Electrolyte",
+      "E": "Electrode active materials"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "electrode_fabrication"
+  },
+  {
+    "id": 59,
+    "source_question_number": 4,
+    "question": "What is electrode calendering?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Compressing an electrode to a desired thickness",
+      "B": "Recording the electrode's fabrication date for warrantee and diagnostics purposes",
+      "C": "Maintaining a log of electrode manufacture rate to ensure that cell production remains on schedule",
+      "D": "Inspecting the electrode coating to detect whether any particles are too small or too large"
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "electrode_fabrication"
+  },
+  {
+    "id": 60,
+    "source_question_number": 1,
+    "question": "Consider a pouch cell built from five negative-electrode current collectors coated on both sides with negative-electrode active materials, and five positive-electrode current collectors coated on both sides with positive-electrode active materials. The cell is constructed with separator material between electrodes, and all negative-electrode current collectors are welded together and attached to the negative pouch-cell terminal, and all positive-electrode current collectors are welded together and attached to the positive pouch-cell terminal. How many negative-electrode/separator/positive-electrode cells are connected in parallel inside this pouch cell?",
+    "type": "numeric",
+    "options": null,
+    "answer": "9",
+    "topic": "cell_manufacturing",
+    "subtopic": "cell_construction"
+  },
+  {
+    "id": 61,
+    "source_question_number": 2,
+    "question": "Which of the following statements is true regarding the active materials used in the negative and positive electrodes of a lithium-ion cell?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Electrode active materials should be small particles that are as spherical as possible.",
+      "B": "Negative electrodes are usually built from a solid layer of graphite.",
+      "C": "Positive electrodes are usually built from a solid layer of a lithium-metal-oxide material.",
+      "D": "Negative-electrode active materials are green in color and positive-electrode active materials are purple in color."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "active_materials"
+  },
+  {
+    "id": 62,
+    "source_question_number": 5,
+    "question": "Which of the following problems can be directly detected during the formation process? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Abnormally high or low cell total charge capacities",
+      "B": "Abnormally high or low cell impedance",
+      "C": "Out-of-tolerance levels of electrode contamination",
+      "D": "Unacceptably high rates of cell self-discharge"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "formation"
+  },
+  {
+    "id": 63,
+    "source_question_number": 3,
+    "question": "What is meant by the \"formation\" process?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is the process either of stacking electrodes (for pouch cells), or winding electrodes (for cylindrical or prismatic cells) for insertion into the cell's package.",
+      "B": "It is the overall process of fabricating a lithium-ion battery cell from beginning to end.",
+      "C": "It is the remainder of the process of constructing a lithium-ion battery cell after the electrodes have already been fabricated.",
+      "D": "It is the process of charging the battery cell for the first time."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "formation"
+  },
+  {
+    "id": 64,
+    "source_question_number": 4,
+    "question": "Why must the electrolyte-fill step be done in a dry room?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is more comfortable for the machine operators to work in a low-humidity environment.",
+      "B": "It is not necessary to perform the electrolyte-fill step in a dry room.",
+      "C": "Moisture absorbed by the electrolyte can lead to reaction products that prematurely degrade the cell.",
+      "D": "Moisture in the environment reacts with the solvent in the electrolyte and can cause hazardous conditions inside the cell-fabrication plant."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "electrolyte_fill"
+  },
+  {
+    "id": 65,
+    "source_question_number": 2,
+    "question": "Which of the following places steps performed during the cell assembly process in the correct order?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "1) Formation process 2) Building the electrode subassembly 3) Packaging the electrode subassembly into the cell casing 4) Filling the cell with electrolyte 5) Final sealing and welding",
+      "B": "1) Building the electrode subassembly 2) Filling the cell with electrolyte 3) Packaging the electrode subassembly into the cell casing 4) Final sealing and welding 5) Formation process",
+      "C": "1) Building the electrode subassembly 2) Packaging the electrode subassembly into the cell casing 3) Filling the cell with electrolyte 4) Final sealing and welding 5) Final inspection",
+      "D": "1) Building the electrode subassembly 2) Packaging the electrode subassembly into the cell casing 3) Filling the cell with electrolyte 4) Final inspection 5) Final sealing and welding"
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "assembly_process"
+  },
+  {
+    "id": 66,
+    "source_question_number": 1,
+    "question": "In a cylindrical or a prismatic cell, what is the primary reason we might desire to weld multiple tabs from each electrode's current collector to its respective cell terminal?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is less expensive to manufacture a cell having multiple tabs per current collector.",
+      "B": "It is easier to build a cell having multiple tabs per current collector than it is to build a cell having only a single tab per current collector.",
+      "C": "It gives the cell a more rigid structure.",
+      "D": "This enables the cell to deliver higher levels of power."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "cell_manufacturing",
+    "subtopic": "cell_construction"
+  },
+  {
+    "id": 67,
+    "source_question_number": 5,
+    "question": "Which of the following is a likely set of consequences of cell aging?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Cell total charge capacity decreases, cell impedance decreases, and cell self-discharge rate increases.",
+      "B": "Cell total charge capacity decreases, cell impedance increases, and cell self-discharge rate increases.",
+      "C": "Cell total charge capacity decreases, cell impedance increases, and cell self-discharge rate decreases.",
+      "D": "Cell total charge capacity increases, cell impedance increases, and cell self-discharge rate decreases."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "aging_effects"
+  },
+  {
+    "id": 68,
+    "source_question_number": 3,
+    "question": "Which of the following aging processes is most accurately described as the formation of treelike metallic structures on the electrodes?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Dendritic growth",
+      "B": "Passivation",
+      "C": "Corrosion",
+      "D": "Evaporation"
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "aging_mechanisms"
+  },
+  {
+    "id": 69,
+    "source_question_number": 4,
+    "question": "Which of the following aging processes is most accurately described as the growth of a solid-electrolyte interphase layer on the surface of electrode particles?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Passivation",
+      "B": "Crystal formation",
+      "C": "Dendritic growth",
+      "D": "Corrosion"
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "aging_mechanisms"
+  },
+  {
+    "id": 70,
+    "source_question_number": 1,
+    "question": "Which of the following are possible underlying causes of eventual cell failure over which a BMS may have some control? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Cell design faults",
+      "B": "Uncontrolled operations",
+      "C": "Normal aging",
+      "D": "Poorly controlled cell manufacturing processes",
+      "E": "Abuse"
+    },
+    "answer": [
+      "B",
+      "C",
+      "E"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "failure_causes"
+  },
+  {
+    "id": 71,
+    "source_question_number": 2,
+    "question": "Which of the following aging processes is most accurately described as consumption of the active chemicals in the cell through undesired chemical reaction with the environment?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Dendritic growth",
+      "B": "Passivation",
+      "C": "Crystal formation",
+      "D": "Corrosion"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "aging_mechanisms"
+  },
+  {
+    "id": 72,
+    "source_question_number": 5,
+    "question": "Which of the following statements are true? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Many times, cell failure is directly caused by overheating.",
+      "B": "Battery packs are expected to survive physical abuse.",
+      "C": "If one cell in a battery pack has a \"soft short circuit,\" the battery can often still supply electrical current to the load.",
+      "D": "Thermal runaway is when heat cannot be removed as quickly as it is spontaneously generated."
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "topic": "battery_safety",
+    "subtopic": "failure_modes"
+  },
+  {
+    "id": 73,
+    "source_question_number": 3,
+    "question": "If one cell in a battery comprising series-connected cells fails open circuit, which of the following is always true?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The battery will go into thermal runaway.",
+      "B": "The battery is no longer able to supply electrical current to the load.",
+      "C": "The self-discharge rate of the remaining cells in the battery will quickly increase.",
+      "D": "The battery still operates, but at a reduced capacity due to the failed cell."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "battery_safety",
+    "subtopic": "failure_modes"
+  },
+  {
+    "id": 74,
+    "source_question_number": 4,
+    "question": "If one cell in a battery comprising series-connected cells fails short circuit, which of the following is always true?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The self-discharge rate of the remaining cells in the battery will quickly increase.",
+      "B": "The battery will go into thermal runaway.",
+      "C": "The battery still operates, but at a reduced capacity due to the failed cell.",
+      "D": "The battery is no longer able to supply electrical current to the load."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "battery_safety",
+    "subtopic": "failure_modes"
+  },
+  {
+    "id": 75,
+    "source_question_number": 1,
+    "question": "What are some possible effects of violating cell temperature and/or voltage specifications? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Electrolyte breakdown",
+      "B": "Electrode plating",
+      "C": "Penetration of separator",
+      "D": "Gassing, swelling, and/or venting",
+      "E": "Overheating and thermal runaway"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "topic": "battery_safety",
+    "subtopic": "abuse_effects"
+  },
+  {
+    "id": 76,
+    "source_question_number": 2,
+    "question": "What are some possible types of physical abuse that might be experienced by a battery pack? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Being penetrated by a sharp object",
+      "B": "Being crushed",
+      "C": "Being overdischarged",
+      "D": "Being immersed in fluids",
+      "E": "Being dropped"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "topic": "battery_safety",
+    "subtopic": "physical_abuse"
+  },
+  {
+    "id": 82,
+    "source_question_number": 3,
+    "question": "What is the purpose of the \"subspace system identification\" step when optimizing model parameter values?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "To determine the hysteresis gamma value γ",
+      "B": "To determine the equivalent-series resistance R₀",
+      "C": "To determine the signed-current state s",
+      "D": "To determine the resistor-capacitor time constants"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "battery_modeling",
+    "subtopic": "parameter_optimization"
+  },
+  {
+    "id": 89,
+    "source_question_number": 3,
+    "question": "What is the purpose of the \"bisection-search\" step when optimizing model parameter values?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "To determine the signed-current states",
+      "B": "To determine the resistor-capacitor time constants",
+      "C": "To determine the equivalent-series resistance R₀",
+      "D": "To determine the hysteresis gamma value γ"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "battery_modeling",
+    "subtopic": "parameter_optimization"
+  },
+  {
+    "id": 91,
+    "source_question_number": 2,
+    "question": "What are some properties of nonlinear optimization?",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "When a nonlinear optimization algorithm converges to a solution, it will be to a local minimum of the objective function.",
+      "B": "When a nonlinear optimization algorithm converges to a solution, it will be to a global minimum of the objective function.",
+      "C": "Nonlinear optimization algorithms, in general, may require a large number of iterations to converge to their solution.",
+      "D": "Nonlinear optimization algorithms, in general, are not guaranteed to converge to a solution."
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "topic": "optimization",
+    "subtopic": "nonlinear_optimization"
+  },
+  {
+    "id": 92,
+    "source_question_number": 1,
+    "question": "Which dynamic test script is always performed at the test temperature, which may be different from 25°C?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Dynamic Test Script #3, which charges the cell to 100% SOC.",
+      "B": "All three Dynamic Test Scripts are performed at the test temperature.",
+      "C": "Dynamic Test Script #1, which executes dynamic profiles over the SOC range of interest.",
+      "D": "Dynamic Test Script #2, which discharges the cell to 0% SOC."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "battery_testing",
+    "subtopic": "dynamic_test"
+  },
+  {
+    "id": 96,
+    "source_question_number": 3,
+    "question": "What is the maximum absolute charging power for this constant-current, constant-voltage charging profile using a constant-current limit of 10A and a maximum voltage of 4.2V? Round your answer to the nearest watt.",
+    "type": "numeric",
+    "options": null,
+    "answer": "42",
+    "topic": "battery_charging",
+    "subtopic": "CCCV_charging"
+  },
+  {
+    "id": 99,
+    "source_question_number": 1,
+    "question": "Suppose that the present \"fixed voltage\" of a cell is 3.7V, the cell's equivalent-series resistance R₀=2mΩ, and we wish to drive the terminal voltage to 4.0V. What value of input current is required to do so? Enter your answer in amperes.",
+    "type": "numeric",
+    "options": null,
+    "answer": "-150",
+    "topic": "battery_modeling",
+    "subtopic": "voltage_current_relationship"
+  },
+  {
+    "id": 100,
+    "source_question_number": 2,
+    "question": "Suppose that the present \"fixed voltage\" of a cell is 3.8V, the cell's equivalent-series resistance R₀=2mΩ, and we wish to extract 60W of power from the cell. What value of input current is required to do so? Enter your answer in amperes (round to the closest integer).",
+    "type": "numeric",
+    "options": null,
+    "answer": "16",
+    "topic": "battery_modeling",
+    "subtopic": "power_extraction"
+  },
+  {
+    "id": 101,
+    "source_question_number": 3,
+    "question": "An electric-vehicle/battery co-simulator can help develop specifications for the vehicle's electric motor. In a simulator like this, what factors are directly impacted ONLY by the specifications of the electric motor? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The instantaneous torque that can be produced.",
+      "B": "The instantaneous battery-pack current.",
+      "C": "The instantaneous power that can be produced.",
+      "D": "The vehicle's maximum acceleration.",
+      "E": "The vehicle's maximum range."
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "topic": "electric_vehicles",
+    "subtopic": "motor_specifications"
+  },
+  {
+    "id": 102,
+    "source_question_number": 2,
+    "question": "What information is required in order to develop a co-simulator of a battery pack and its load? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "A precise description of a \"second-life\" task the battery will be required to fulfill after it has aged to the point it is no longer suitable to power the present load.",
+      "B": "A precise description of the task the load is required to accomplish.",
+      "C": "A mathematical model that describes the operation of the load.",
+      "D": "A mathematical model that describes the operation of the battery.",
+      "E": "A mathematical model that describes the connection between the load and the battery."
+    },
+    "answer": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "topic": "electric_vehicles",
+    "subtopic": "co_simulation"
+  },
+  {
+    "id": 103,
+    "source_question_number": 1,
+    "question": "For which of the following battery-powered systems would it be reasonable to develop a detailed co-simulator of the battery and its load? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Utilities-scale grid energy storage",
+      "B": "Mobile (cell) phones",
+      "C": "Battery-operated power tools",
+      "D": "Flashlights",
+      "E": "Hybrid-electric vehicles"
+    },
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "topic": "electric_vehicles",
+    "subtopic": "co_simulation"
+  },
+  {
+    "id": 114,
+    "source_question_number": 5,
+    "question": "Assume that one drive-cycle profile covers a distance of 15 km. If the state of charge of the battery before starting the drive cycle is 90% and the state of charge after completing the drive cycle is 80%, what is the vehicle range? Enter your answer in kilometers (km) with one digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "120.0",
+    "topic": "electric_vehicles",
+    "subtopic": "vehicle_range"
+  },
+  {
+    "id": 119,
+    "source_question_number": 11,
+    "question": "Consider two random processes X_k and Y_k where we compute the value Y_k = 0.8Y_{k-1} + 0.2X_{k-1}. If X_k is a white-noise process, what can we say about Y_k?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Y_k is also a white-noise process.",
+      "B": "Y_k cannot be a white-noise process.",
+      "C": "Y_k may or may not be a white-noise process."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "probability_statistics",
+    "subtopic": "random_processes"
+  },
+  {
+    "id": 120,
+    "source_question_number": 12,
+    "question": "Which of the following statements are always true about Gaussian random processes? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Gaussian random processes are always white.",
+      "B": "They can be reasonable models of noises that are themselves caused by the summation of many independent random causes.",
+      "C": "Gaussian random processes are always stationary.",
+      "D": "The pdf of the random process at any point in time can be completely specified by the mean and covariance of the process at that point in time."
+    },
+    "answer": [
+      "B",
+      "D"
+    ],
+    "topic": "probability_statistics",
+    "subtopic": "gaussian_processes"
+  },
+  {
+    "id": 121,
+    "source_question_number": 8,
+    "question": "Consider a vector random variable X having multivariable Gaussian pdf with mean x̄=[0 1]ᵀ and covariance Σ_X=[[2,0],[0,4]]. Compute f_X(x) for x=[1 1]ᵀ. Enter your answer with 3 digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.044",
+    "topic": "probability_statistics",
+    "subtopic": "multivariate_gaussian"
+  },
+  {
+    "id": 122,
+    "source_question_number": 9,
+    "question": "If two jointly distributed random variables are independent, are they uncorrelated also?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Yes: they are always uncorrelated also.",
+      "B": "Sometimes: they may be correlated or they may be uncorrelated.",
+      "C": "No: they are never uncorrelated also."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "probability_statistics",
+    "subtopic": "independence_correlation"
+  },
+  {
+    "id": 123,
+    "source_question_number": 10,
+    "question": "If two jointly distributed random variables are uncorrelated, are they independent also?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Yes: they are always independent also.",
+      "B": "Sometimes: they may be independent or they may not be independent.",
+      "C": "No: they are never independent also."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "probability_statistics",
+    "subtopic": "independence_correlation"
+  },
+  {
+    "id": 124,
+    "source_question_number": 6,
+    "question": "The mean or expected value of a scalar random variable is a special case of the expression for the mean of a vector random variable. For this problem, consider a scalar random variable X having the following pdf: f_X(x)=0.5 for 0<x<2, 0 otherwise. What is E[X]? Enter your answer with one digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "1.0",
+    "topic": "probability_statistics",
+    "subtopic": "expected_value"
+  },
+  {
+    "id": 125,
+    "source_question_number": 7,
+    "question": "The variance of a scalar random variable is a special case of the expression for the covariance of a vector random variable. For this problem, consider a scalar random variable X having pdf: f_X(x)=1/6 for -3<x<3, 0 otherwise. What is the variance of random variable X? Enter your answer with one digit to the right of the decimal point. (Hint: E[X]=0 for this particular random variable.)",
+    "type": "numeric",
+    "options": null,
+    "answer": "3.0",
+    "topic": "probability_statistics",
+    "subtopic": "variance"
+  },
+  {
+    "id": 126,
+    "source_question_number": 3,
+    "question": "Consider an electrode material for which c_{s,max}=31368 mol/m³. If θ_{0%}=0.04 and θ_{100%}=0.74, what is the average concentration of lithium in the electrode for a cell state-of-charge of 25%? Enter your answer in mol/m³, rounded to the nearest integer.",
+    "type": "numeric",
+    "options": null,
+    "answer": "6744",
+    "topic": "electrochemistry",
+    "subtopic": "lithium_concentration"
+  },
+  {
+    "id": 127,
+    "source_question_number": 4,
+    "question": "Suppose that 4.5 Ah of charge is removed from a fully charged lithium-ion cell before it is fully discharged. What type of cell capacity is equal to 4.5 Ah?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Residual capacity",
+      "B": "Discharge capacity",
+      "C": "Total capacity",
+      "D": "Nominal capacity"
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "battery_fundamentals",
+    "subtopic": "cell_capacity"
+  },
+  {
+    "id": 128,
+    "source_question_number": 5,
+    "question": "Consider a cell having total capacity of 10 Ah and residual capacity of 4 Ah. What is the state of charge of the cell? Enter your answer as a fraction between 0 and 1, with two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.40",
+    "topic": "battery_fundamentals",
+    "subtopic": "state_of_charge"
+  },
+  {
+    "id": 129,
+    "source_question_number": 1,
+    "question": "Which of the following would be considered \"states\" of a lithium-ion cell (as opposed to \"parameters\")? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Cell state-of-charge",
+      "B": "Cell total capacity Q",
+      "C": "Cell diffusion resistor current",
+      "D": "Cell hysteresis voltage",
+      "E": "Cell equivalent-series resistance R₀"
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "states_vs_parameters"
+  },
+  {
+    "id": 130,
+    "source_question_number": 2,
+    "question": "What could be some advantages of implementing an estimator that produces very high-fidelity estimates of state of charge? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Consistently good estimates of SOC produced by the BMS can reduce the cost of the battery pack needed to meet specific design requirements.",
+      "B": "Consistently good estimates of SOC will unlock greater pack performance.",
+      "C": "Consistently good estimates of SOC will help increase pack longevity.",
+      "D": "Consistently good estimates of SOC enable smaller battery packs for the same design requirements.",
+      "E": "Consistently good estimates of SOC enhance power-system reliability."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "SOC_benefits"
+  },
+  {
+    "id": 131,
+    "source_question_number": 9,
+    "question": "What are possible reasons for a large entry in the Kalman gain matrix L_k? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "We are very confident in the predicted value of the state ŷ_k⁻.",
+      "B": "The corresponding state is highly coupled to the corresponding output, so the measurement contains a lot of information that could be helpful in updating the state.",
+      "C": "The corresponding measurement has a lot of sensor noise, which will be suppressed by this large entry in L_k.",
+      "D": "The corresponding state has a high uncertainty and could benefit from a large adjustment."
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "kalman_gain"
+  },
+  {
+    "id": 132,
+    "source_question_number": 10,
+    "question": "What is the significance of the state estimation error covariance matrix Σ_{x̃,k}⁺?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is needed to be able to compute the Kalman gain matrix L_k.",
+      "B": "It indicates the uncertainty of the predicted state.",
+      "C": "It allows computing error bounds on the state estimate produced by the Kalman filter.",
+      "D": "It is needed to compute the output prediction error ỹ_k=y_k-ŷ_k⁻."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "error_covariance"
+  },
+  {
+    "id": 133,
+    "source_question_number": 7,
+    "question": "To compute x̂_k⁻, Σ_{x̃,k}⁻, and ŷ_k, what information do we require? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "We need to know model matrices A_{k-1}, B_{k-1}, C_k, and D_k.",
+      "B": "We need to know the process-noise covariance matrix Σ_{w̃}.",
+      "C": "We need to know the sensor-noise covariance matrix Σ_{ṽ}.",
+      "D": "We need to have an estimate of the prior values of the state vector, x̂_{k-1}⁺.",
+      "E": "We need to know the error covariance matrix of the prior state estimate, Σ_{x̃,k-1}⁺."
+    },
+    "answer": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "prediction_step"
+  },
+  {
+    "id": 134,
+    "source_question_number": 8,
+    "question": "To compute x̂_k⁺ and Σ_{x̃,k}⁺, what information do we require? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The state prediction error covariance Σ_{x̃,k}⁻",
+      "B": "The process-noise covariance matrix Σ_{w̃}",
+      "C": "The sensor-noise covariance matrix Σ_{ṽ}",
+      "D": "The model matrices C_k and D_k",
+      "E": "The predicted value of the state at the present time, x̂_k⁻"
+    },
+    "answer": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "update_step"
+  },
+  {
+    "id": 135,
+    "source_question_number": 6,
+    "question": "Which of the following assumptions did we make when deriving the linear Kalman filter steps? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "We assumed that both the process noises and sensor noises experienced by the system have Gaussian probability density functions at every point in time.",
+      "B": "We assumed that the process and sensor noises experienced by the system are mutually uncorrelated.",
+      "C": "We assumed that the system whose state we are estimating is represented in a linear state-space form.",
+      "D": "We assumed that the system whose state we are estimating is represented in a time-invariant state-space form.",
+      "E": "We assumed that both the process noises and sensor noises experienced by the system are white noises."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "assumptions"
+  },
+  {
+    "id": 136,
+    "source_question_number": 4,
+    "question": "What was the critical assumption that we made when finding an equation to express E[x̃_k⁻|y_k] as part of the generic Gaussian sequential probabilistic inference solution?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "That the output equation of the model, which computes y_k every time step, is a linear equation.",
+      "B": "That x̃_k⁻ and y_k have a joint Gaussian distribution.",
+      "C": "That the state equation of the model, which updates x_k every time step, is a linear equation.",
+      "D": "That x̃_k⁻ and y_k are uncorrelated.",
+      "E": "That x̃_k⁻ and y_k are both scalar random variables."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "derivation"
+  },
+  {
+    "id": 137,
+    "source_question_number": 5,
+    "question": "What are the uses of the Kalman-filter gain factor L_k?",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "It is a gain factor used to maximize the covariance Σ_{x̃,k}⁺.",
+      "B": "It is the optimal blend factor between new information in ỹ_k and the prediction x̂_k⁻ when computing the state estimate x̂_k⁺.",
+      "C": "It is the reciprocal of the Schur complement of a block covariance matrix used in the derivation.",
+      "D": "It is used in a Kalman-filtering step to eliminate noise from the measured output when updating the state estimate.",
+      "E": "It is a scale factor used in computing the uncertainty of the state estimate from the uncertainty of the prediction."
+    },
+    "answer": [
+      "B",
+      "E"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "kalman_gain"
+  },
+  {
+    "id": 138,
+    "source_question_number": 1,
+    "question": "Consider random variable X having Gaussian distribution with mean of 1 and variance of 2, random variable Y having Gaussian distribution with mean of 2 and variance of 3. That is, X~N(1,2) and Y~N(2,3). Also consider random variable Z=3X+2Y. What is E[Z]?",
+    "type": "numeric",
+    "options": null,
+    "answer": "7",
+    "topic": "probability_statistics",
+    "subtopic": "linear_combinations"
+  },
+  {
+    "id": 141,
+    "source_question_number": 10,
+    "question": "If we do not believe that the true initial state of the battery x₀ is inside the error bounds x̂₀⁺ ± 3√(diag(Σ_{x̃,0}⁺)), what should we do?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "We should increase Σ_{w̃}",
+      "B": "We should decrease Σ_{w̃}",
+      "C": "We should decrease Σ_{x̃,0}⁺",
+      "D": "We should increase Σ_{x̃,0}⁺",
+      "E": "We should increase Σ_{ṽ}",
+      "F": "We should decrease Σ_{ṽ}"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "initialization"
+  },
+  {
+    "id": 142,
+    "source_question_number": 9,
+    "question": "When we initialize a Kalman filter battery state estimator after the battery load has been disconnected for a long time (e.g., several hours up to a few days), which of the following should we do? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "We should reset the SOC component in x̂₀⁺ to zero.",
+      "B": "We should reset the diffusion resistor-capacitor current(s) component(s) in x̂₀⁺ to zero.",
+      "C": "We should reset the dynamic hysteresis component in x̂₀⁺ to zero.",
+      "D": "We should compute a new value for the SOC component in x̂₀⁺ based on looking up a voltage measurement in a table of SOC as a function of OCV.",
+      "E": "We should set the dynamic hysteresis component in x̂₀⁺ to the value of that state estimate that was computed just prior to removing the load from the battery pack."
+    },
+    "answer": [
+      "B",
+      "D",
+      "E"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "battery_initialization"
+  },
+  {
+    "id": 143,
+    "source_question_number": 7,
+    "question": "Suppose that ỹ_k=[2 -1]ᵀ and Σ_{ỹ,k}=[[2,1],[1,2]]. What is the \"normalized estimation error squared (NEES)\" e_k²? Enter your answer with two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "4.67",
+    "topic": "kalman_filter",
+    "subtopic": "NEES"
+  },
+  {
+    "id": 145,
+    "source_question_number": 5,
+    "question": "Why might a linear Kalman filter become unstable? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "A linear Kalman filter will become unstable if its computation of x̂_k⁺ is not equal to the true x_k.",
+      "B": "A linear Kalman filter will become unstable if Σ_{x̃,k}⁺ loses symmetry.",
+      "C": "A linear Kalman filter will become unstable if Σ_{x̃,k}⁺ becomes non-positive-definite (has nonpositive eigenvalues).",
+      "D": "A linear Kalman filter will become unstable if the system whose state it is estimating is unstable.",
+      "E": "A linear Kalman filter will become unstable if either the process noise w_k or sensor noise v_k is very large."
+    },
+    "answer": [
+      "B",
+      "C"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "stability"
+  },
+  {
+    "id": 148,
+    "source_question_number": 1,
+    "question": "Suppose that you are given a state-space model x_k=0.8x_{k-1}+0.4u_{k-1}+w_{k-1}, y_k=0.5x_k+0.8u_k+v_k. Furthermore, assume the following values: x̂₀⁺=0.5, Σ_{x̃,0}⁺=1, u₀=0, u₁=1, Σ_{w̃}=0.2, Σ_{ṽ}=0.1, y₁=2.5. Using the linear Kalman-filter equations, determine the value of Σ_{x̃,1}⁻. Enter your answer with two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.84",
+    "topic": "kalman_filter",
+    "subtopic": "prediction_covariance"
+  },
+  {
+    "id": 153,
+    "source_question_number": 5,
+    "question": "Consider a system having nonlinear model: x_k=x_{k-1}²+u_{k-1}+w_{k-1}², y_k=x_k³+2u_k+√v_k. If x̂_k⁻=1, u_k=-1, v̄_k=4, Σ_{ṽ}=0.5 and Σ_{x̃,k}⁻=1, what is L_k? Enter your answer with two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.33",
+    "topic": "kalman_filter",
+    "subtopic": "EKF_gain"
+  },
+  {
+    "id": 155,
+    "source_question_number": 3,
+    "question": "Consider a system having nonlinear output equation y_k=x_k³+2u_k+√v_k. If x̂_k⁻=1, u_k=-1, v̄_k=4, what is Ĉ_k? Enter your answer with one digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "3.0",
+    "topic": "kalman_filter",
+    "subtopic": "EKF_linearization"
+  },
+  {
+    "id": 156,
+    "source_question_number": 4,
+    "question": "Consider a system having nonlinear model: x_k=x_{k-1}²+u_{k-1}+w_{k-1}², y_k=x_k³+2u_k+√v_k. If x̂_{k-1}⁺=1, u_{k-1}=-1, w̄_{k-1}=4, Σ_{w̃}=0.01 and Σ_{x̃,k-1}⁺=1, what is Σ_{x̃,k}⁻? Enter your answer with two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "4.64",
+    "topic": "kalman_filter",
+    "subtopic": "EKF_covariance"
+  },
+  {
+    "id": 157,
+    "source_question_number": 1,
+    "question": "Which of the following output equations are linear, so could be used in a linear Kalman filter such as the one derived last week? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "y_k=2.5x_k+0.2u_k",
+      "B": "y_k=0.8x_k×u_k+v_k",
+      "C": "y_k=sin(πk/2)x_k+v_k",
+      "D": "y_k=-0.5x_k+2u_k+v_k-1",
+      "E": "y_k=0.9√x_k+0.3u_k+v_k"
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "linearity"
+  },
+  {
+    "id": 158,
+    "source_question_number": 2,
+    "question": "Consider a system having nonlinear state equation x_k=x_{k-1}²+u_{k-1}+w_{k-1}². If x̂_{k-1}⁺=1, u_{k-1}=-1, w̄_{k-1}=4, what is Â_{k-1}? Enter your answer with one digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "2.0",
+    "topic": "kalman_filter",
+    "subtopic": "EKF_linearization"
+  },
+  {
+    "id": 162,
+    "source_question_number": 7,
+    "question": "Suppose that we store the state-prediction sigma points in matrix form as X_k^{x,-}=[[0.6,0.3,0.8,0.9,0.4],[0,0.6,0.8,0.2,0.2]] and that α_k^{(c)}=0.2 for all k. We can compute that Σ_{x̃,k}⁻=[[0.052,0],[0,b]]. What is b? Enter your answer with four digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.0864",
+    "topic": "kalman_filter",
+    "subtopic": "SPKF_covariance"
+  },
+  {
+    "id": 165,
+    "source_question_number": 6,
+    "question": "Suppose that we store the state-prediction sigma points in matrix form as X_k^{x,-}=[[0.6,0.3,0.8,0.9,0.4],[0,0.6,0.8,0.2,0.2]] and that α_k^{(m)}=0.2 for all k. We can compute that x̂_k⁻=[0.6, a]ᵀ. What is a? Enter your answer with two digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.36",
+    "topic": "kalman_filter",
+    "subtopic": "SPKF_prediction"
+  },
+  {
+    "id": 166,
+    "source_question_number": 1,
+    "question": "Consider the nonlinear equation y=f(x)=x³+1, where the input x is a Gaussian random variable having mean of 1 and variance of 1. We desire to calculate the statistics of the output variable y using the approach used by EKF. If we approximate E[f(x)] with f(E[x]), what value do we find for E[y]? Enter your answer with one digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "2.0",
+    "topic": "kalman_filter",
+    "subtopic": "EKF_approximation"
+  },
+  {
+    "id": 169,
+    "source_question_number": 5,
+    "question": "If a multicell battery pack is subjected to a charge pulse, what is true regarding the diffusion-resistor current levels of every cell in the battery pack during the charge pulse (you may assume that there is no current-sensor bias or noise)?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "All diffusion-resistor current values are increasing (in a signed sense).",
+      "B": "All diffusion-resistor current values are decreasing (in a signed sense).",
+      "C": "Some diffusion-resistor current values are increasing and some are decreasing. It is not possible to state a general rule."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "pack_estimation"
+  },
+  {
+    "id": 170,
+    "source_question_number": 3,
+    "question": "Suppose that we wish to implement an SPKF on an ESC model having one resistor-capacitor pair, but we also want to estimate current-sensor bias. How many sigma points are in the set X_k^{a,+}?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "11",
+      "D": "13",
+      "E": "15"
+    },
+    "answer": [
+      "E"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "SPKF_sigma_points"
+  },
+  {
+    "id": 171,
+    "source_question_number": 4,
+    "question": "If a multicell battery pack is subjected to a discharge pulse, what is true regarding the hysteresis levels of every cell in the battery pack during the discharge (you may assume that there is no current-sensor bias or noise)?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The dynamic hysteresis is increasing and the instantaneous hysteresis value is negative.",
+      "B": "The dynamic hysteresis is increasing and the instantaneous hysteresis value is positive.",
+      "C": "The dynamic hysteresis is decreasing and the instantaneous hysteresis value is negative.",
+      "D": "The dynamic hysteresis is decreasing and the instantaneous hysteresis value is positive.",
+      "E": "The dynamic hysteresis value may be moving in different directions for all cells, depending on prior state values."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "pack_hysteresis"
+  },
+  {
+    "id": 172,
+    "source_question_number": 1,
+    "question": "Suppose that we wish to implement an EKF on an ESC model having one resistor-capacitor pair, but we also want to estimate current-sensor bias. What will be the dimension of the Â_k matrix?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "3×3",
+      "B": "4×4",
+      "C": "4×3",
+      "D": "3×4",
+      "E": "4×1"
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "EKF_dimensions"
+  },
+  {
+    "id": 173,
+    "source_question_number": 2,
+    "question": "Suppose that we wish to implement an EKF on an ESC model having one resistor-capacitor pair, but we also want to estimate current-sensor bias. What will be the dimension of the B̂_k matrix?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "4×1",
+      "B": "4×2",
+      "C": "3×1",
+      "D": "3×2",
+      "E": "4×4"
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "kalman_filter",
+    "subtopic": "EKF_dimensions"
+  },
+  {
+    "id": 174,
+    "source_question_number": 2,
+    "question": "In the output equation used by the pack \"bar\" filter, is the variance of the averaged sensor noises v_k bigger than, smaller than, or equal to the variance of the sensor noises on the individual cells?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is bigger.",
+      "B": "It is smaller.",
+      "C": "It is equal."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "bar_filter"
+  },
+  {
+    "id": 175,
+    "source_question_number": 3,
+    "question": "What is the purpose of n_{k-1}^b in the model used by the pack \"bar\" filter?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is a noise that we generate randomly as the filter executes and add to the state estimate so that it can adapt.",
+      "B": "It is a term in the model whose covariance allows the filter to adapt the state, but we don't actually generate samples as the filter executes. It is a fictitious noise only.",
+      "C": "It is a measured input to the filter that enables updating the bias state during the prediction step.",
+      "D": "It is a measured input to the filter that enables updating the bias state during the measurement-update step."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "bar_filter"
+  },
+  {
+    "id": 176,
+    "source_question_number": 1,
+    "question": "Before answering this question, you will need to attempt to derive the \"bar filter\" equations on slide 3 of the lecture notes. What assumptions do we need to make to derive these equations from the standard ESC model? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "We assume that A_RC, B_RC, and γ are the same for all cells in the multicell battery pack.",
+      "B": "We assume that all cells in the multicell battery pack have identical SOC.",
+      "C": "If we show the dependence of Ah_k on cell capacity as Ah_k(Q⁻¹), then we must assume that E[Ah_k(Q⁻¹)]=Ah_k(E[Q⁻¹]).",
+      "D": "We assume that all cells in the multicell battery pack have identical dynamic hysteresis levels.",
+      "E": "If we show the dependence of OCV on cell SOC as OCV(z_k), then we must assume that E[OCV(z_k)]=OCV(E[z_k])."
+    },
+    "answer": [
+      "A",
+      "C",
+      "E"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "bar_filter_derivation"
+  },
+  {
+    "id": 177,
+    "source_question_number": 1,
+    "question": "Could we use the same method from this lesson that derived equations for a \"delta\" filter for SOC to instead derive equations for a \"delta\" filter for a dynamic hysteresis state so that we could then write h_k^{(i)}=h̄_k+Δh_k^{(i)}?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Yes, we can.",
+      "B": "No, we cannot."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "delta_filter"
+  },
+  {
+    "id": 178,
+    "source_question_number": 2,
+    "question": "Could we use the same method from this lesson that derived equations for a \"delta\" filter for SOC to instead derive equations for a \"delta\" filter for current-sensor bias states so that we could then write i_k^{b(i)}=ī_k+Δi_k^{b(i)}?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Yes, we can.",
+      "B": "No, we cannot."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "delta_filter"
+  },
+  {
+    "id": 179,
+    "source_question_number": 3,
+    "question": "In this lesson, you learned that an SPKF can be used as a \"delta\" filter. Could an EKF be used instead?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Yes, it can.",
+      "B": "No, it cannot."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "delta_filter"
+  },
+  {
+    "id": 183,
+    "source_question_number": 9,
+    "question": "Why is it difficult to estimate total capacity accurately?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The sensitivity of voltage to capacity is small.",
+      "B": "A cell may be subjected to both high and low-current pulses.",
+      "C": "It is expensive to put temperature sensors on every cell.",
+      "D": "Total capacity has no impact on measured cell voltage."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "capacity_estimation"
+  },
+  {
+    "id": 184,
+    "source_question_number": 10,
+    "question": "How do we maximize our ability to estimate total capacity accurately?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Minimize the change in temperature over a period of time.",
+      "B": "Minimize the magnitude of the electrical current required by the load.",
+      "C": "Charge or discharge the cell for long periods to maximize change in SOC.",
+      "D": "Use random HEV-like current pulses as load to the battery pack."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "capacity_estimation"
+  },
+  {
+    "id": 185,
+    "source_question_number": 7,
+    "question": "Which of the following degradation mechanisms are found in both the negative and positive composite electrodes? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Contact loss due to strains.",
+      "B": "Binder decomposition.",
+      "C": "Corrosion of the current collectors.",
+      "D": "Oxidation of conductive particles."
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "degradation_mechanisms"
+  },
+  {
+    "id": 187,
+    "source_question_number": 5,
+    "question": "Which of the following surface effects dominates degradation in positive electrodes?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The formation of an SEI-like surface film.",
+      "B": "Metal dissolution.",
+      "C": "Changes in porosity as a film layer grows.",
+      "D": "Lithium plating."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "positive_electrode_degradation"
+  },
+  {
+    "id": 188,
+    "source_question_number": 6,
+    "question": "Which of the following mechanisms degrades positive electrodes in the bulk? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Structural disordering, which can collapse the structures that allow lithium movement.",
+      "B": "Solvent co-intercalation into electrode particles.",
+      "C": "Phase transitions, which can cause formation of high-impedance layers in the particle.",
+      "D": "Phase transitions, which can cause particle cracking."
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "positive_electrode_degradation"
+  },
+  {
+    "id": 189,
+    "source_question_number": 3,
+    "question": "Which consequence of current-collector corrosion directly leads to a safety hazard?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Current-collector corrosion products become part of the SEI film.",
+      "B": "Current-collector corrosion causes reduced contact between the current collector and electrode, increasing resistance.",
+      "C": "Current-collector corrosion causes nonuniform current and potential distributions in the cell.",
+      "D": "Current-collector metals provide annealing sites, promoting dendrite growth."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "corrosion"
+  },
+  {
+    "id": 190,
+    "source_question_number": 4,
+    "question": "Which of the following bulk aging mechanisms causes capacity loss due to loss of active material (versus loss of lithium inventory due to side reaction)?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Graphite exfoliation",
+      "B": "Particle cracking",
+      "C": "SEI-layer cracking",
+      "D": "Gas evolution inside particles"
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "capacity_loss"
+  },
+  {
+    "id": 191,
+    "source_question_number": 1,
+    "question": "As cell total capacity fades, why is it important for a BMS to estimate its present value? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Because total capacity is a major contributing factor when estimating SOC using coulomb counting.",
+      "B": "Because total capacity is a major contributing factor when estimating SOC using a nonlinear Kalman filter.",
+      "C": "Because total capacity is a major contributing factor to power calculations.",
+      "D": "Because total capacity is a major contributing factor to total energy calculations."
+    },
+    "answer": [
+      "A",
+      "D"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "capacity_importance"
+  },
+  {
+    "id": 192,
+    "source_question_number": 2,
+    "question": "Which of the following are true about the process of solid-electrolyte interphase (SEI) layer growth? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The process increases resistance to ion transfer, and thus contributes to power fade.",
+      "B": "The process occurs only during the \"formation\" process, when the cell is charged for the first time.",
+      "C": "The process consumes lithium and causes capacity fade.",
+      "D": "The process forms a film layer on the negative-electrode particle surface."
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "topic": "battery_aging",
+    "subtopic": "SEI_growth"
+  },
+  {
+    "id": 198,
+    "source_question_number": 4,
+    "question": "Minimizing the χ²_WTLS cost function will compute Q̂ such that the line Y=Q̂X is closer to:",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Data points where σ²_{x_i} is small and σ²_{y_i} is large.",
+      "B": "Data points where σ²_{x_i} is large and σ²_{y_i} is small.",
+      "C": "Data points where σ²_{x_i} and σ²_{y_i} are both small.",
+      "D": "Data points where σ²_{x_i} and σ²_{y_i} are both large."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "WTLS"
+  },
+  {
+    "id": 199,
+    "source_question_number": 5,
+    "question": "Which property of the WLS solution does the WTLS solution share?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Both solutions have a closed-form expression.",
+      "B": "Both solutions have a recursive-update mechanism for efficient implementation on a BMS.",
+      "C": "Both solutions allow for a fading-memory (and recursive) version.",
+      "D": "The WTLS solution has none of these nice properties of the WLS solution."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "WTLS"
+  },
+  {
+    "id": 200,
+    "source_question_number": 2,
+    "question": "In the linear form y=Qx used to estimate total capacity, what is the meaning of y?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is the net charge, in Ah, added to the cell between two points in time.",
+      "B": "It is the net charge, in Ah, removed from the cell between two points in time.",
+      "C": "It is the net decrease in cell SOC between two points in time.",
+      "D": "It is the net increase in cell SOC between two points in time."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "capacity_estimation"
+  },
+  {
+    "id": 201,
+    "source_question_number": 3,
+    "question": "When minimizing the χ²_WLS cost function, the solution finds Q̂ for the equation Y≈Q̂X such that: (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The solution for Q̂ places the line Y=Q̂X closer to data points having high values of σ²_{y_i}.",
+      "B": "The solution for Q̂ places the line Y=Q̂X closer to data points having small values of σ²_{x_i}.",
+      "C": "The solution for Q̂ places the line Y=Q̂X closer to data points having low values of σ²_{y_i}.",
+      "D": "The solution for Q̂ places the line Y=Q̂X closer to data points having large values of σ²_{x_i}."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "WLS"
+  },
+  {
+    "id": 202,
+    "source_question_number": 1,
+    "question": "What is the fundamental problem with using (ordinary or weighted) least squares regression to find estimates of total capacity?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "In the data points used to fit the regression line, only x has errors, and so least-squares does not find an unbiased solution.",
+      "B": "In the data points used to fit the regression line, both x and y have errors, and so least-squares does not find an unbiased solution.",
+      "C": "In the data points used to fit the regression line, neither x nor y have errors, and so least-squares does not find an unbiased solution.",
+      "D": "In the data points used to fit the regression line, only y has errors, and so least-squares does not find an unbiased solution."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "least_squares"
+  },
+  {
+    "id": 204,
+    "source_question_number": 8,
+    "question": "What are some good features of χ²_AWTLS? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The cost function is equal to χ²_WTLS if σ_{x_i}=σ_{y_i} for all i.",
+      "B": "The cost function is equal to χ²_WTLS in all cases. It is just written in a different way that leads more easily to computing a solution.",
+      "C": "The cost function is equal to χ²_WTLS if σ_{x_i}=kσ_{y_i} for some constant k and all i.",
+      "D": "The cost function is written only in terms of known quantities plus Q̂, so is ready to optimize."
+    },
+    "answer": [
+      "A",
+      "D"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "AWTLS"
+  },
+  {
+    "id": 206,
+    "source_question_number": 7,
+    "question": "In the new geometry definitions for AWTLS, what is the difference between δx_i and Δx_i?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Δx_i is the vertical distance between (x_i,y_i) and (X_i,Y_i) while δx_i is the vertical distance between (x_i,y_i) and the line Y=Q̂x_i.",
+      "B": "δx_i is the vertical distance between (x_i,y_i) and (X_i,Y_i) while Δx_i is the vertical distance between (x_i,y_i) and the line Y=Q̂x_i.",
+      "C": "Δx_i is the horizontal distance between (x_i,y_i) and (X_i,Y_i) while δx_i is the horizontal distance between (x_i,y_i) and the line Y=Q̂x_i.",
+      "D": "δx_i is the horizontal distance between (x_i,y_i) and (X_i,Y_i) while Δx_i is the horizontal distance between (x_i,y_i) and the line Y=Q̂x_i."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "AWTLS_geometry"
+  },
+  {
+    "id": 207,
+    "source_question_number": 6,
+    "question": "Which of the following is true regarding the new geometry used by AWTLS?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The new geometry will lead to a method for finding Q̂ that is still nonrecursive, but the value found for Q̂ will be optimal with respect to the WTLS cost function.",
+      "B": "The new geometry will lead to a simple recursive method to find Q̂, but the value found for Q̂ will be suboptimal with respect to the WTLS cost function.",
+      "C": "The new geometry will lead to a method for finding Q̂ that is still nonrecursive, and the value found for Q̂ will be suboptimal with respect to the WTLS cost function.",
+      "D": "The new geometry will lead to a simple recursive method to find Q̂, and the value found for Q̂ will also be optimal with respect to the WTLS cost function."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "AWTLS"
+  },
+  {
+    "id": 208,
+    "source_question_number": 5,
+    "question": "What is the purpose of the new proposed geometry used by AWTLS?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It enforces a nonperpendicular mapping between the line segment joining (x_i,y_i) to (X_i,Y_i) and the line Y=Q̂X for every data point, assuming a proportional relationship between σ²_{x_i} and σ²_{y_i}.",
+      "B": "It enforces a nonperpendicular mapping between the line segment joining (x_i,y_i) to (X_i,Y_i) and the line Y=Q̂X, for every data point but still takes differing σ²_{x_i} and σ²_{y_i} into account.",
+      "C": "It enforces a perpendicular mapping between the line segment joining (x_i,y_i) to (X_i,Y_i) and the line Y=Q̂X for every data point, assuming a proportional relationship between σ²_{x_i} and σ²_{y_i}.",
+      "D": "It enforces a perpendicular mapping between the line segment joining (x_i,y_i) to (X_i,Y_i) and the line Y=Q̂X, for every data point but still takes differing σ²_{x_i} and σ²_{y_i} into account."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "AWTLS_geometry"
+  },
+  {
+    "id": 210,
+    "source_question_number": 4,
+    "question": "Geometrically, what is the difference between WTLS and TLS?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "WTLS maps (x_i,y_i) to (X_i,Y_i) such that the mapping is nonperpendicular to the line Y=Q̂X, while the TLS mapping is perpendicular.",
+      "B": "Both WTLS and TLS map (x_i,y_i) to (X_i,Y_i) such that the mapping is nonperpendicular to the line Y=Q̂X.",
+      "C": "WTLS maps (x_i,y_i) to (X_i,Y_i) such that the mapping is perpendicular to the line Y=Q̂X, while the TLS mapping is nonperpendicular.",
+      "D": "Neither WTLS nor TLS map (x_i,y_i) to (X_i,Y_i) such that the mapping is nonperpendicular to the line Y=Q̂X."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "TLS_vs_WTLS"
+  },
+  {
+    "id": 218,
+    "source_question_number": 5,
+    "question": "This question concerns the simulation of hybrid-electric-vehicle scenario 2. Change the initial random-number seeds from \"2\" to \"3\". For this simulation, why do TLS and AWTLS both perform better than WTLS (especially visible in terms of their tighter error bounds)?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Because WTLS computes a suboptimal solution to its cost function.",
+      "B": "Because WTLS requires iterating a nonlinear solution and may not have converged.",
+      "C": "Because TLS and AWTLS are unbiased by errors in x_i but WTLS is biased by these errors.",
+      "D": "Because TLS and AWTLS can both be initialized with knowledge of Q_nom."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "state_estimation",
+    "subtopic": "method_comparison"
+  },
+  {
+    "id": 223,
+    "source_question_number": 5,
+    "question": "Which parameter-estimation SPKF steps remain essentially unchanged in conceptual form when compared to the final equations that apply SPKF to estimate a model's state?",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Step 1c: Predict system output",
+      "B": "Step 2a: Estimator gain matrix",
+      "C": "Step 2b: Parameter estimate measurement update",
+      "D": "Step 2c: Estimation error covariance measurement update"
+    },
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "SPKF"
+  },
+  {
+    "id": 224,
+    "source_question_number": 4,
+    "question": "The parameter-model \"state\" equation has a linear form, which simplifies the computations in several SPKF steps compared to the SPKF for a fully nonlinear model. Which step(s) are simplified? Select all that apply.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Step 1a: Parameter prediction time update",
+      "B": "Step 1b: Prediction error covariance time update",
+      "C": "Step 1c: Predict system output",
+      "D": "Step 2a: Estimator gain matrix"
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "SPKF"
+  },
+  {
+    "id": 225,
+    "source_question_number": 3,
+    "question": "In addition to defining \"state\" and \"output\" equations for the parameters themselves, how must we modify the \"state\" and \"output\" equations for the model that describes the relationship between electrical current input to a cell and the cell's output voltage? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "We must use the same measurement-noise input to both output equations.",
+      "B": "We must explicitly show dependence on the parameter vector θ in the state equation f(·) and the output equation h(·).",
+      "C": "We must use the same process-noise input to both state equations.",
+      "D": "We must make both output equations d_k=h(·) and y_k=h(·) describe the same measurement."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "model_modification"
+  },
+  {
+    "id": 226,
+    "source_question_number": 2,
+    "question": "Consider the \"output equation\" of the model describing parameters, d_k=h(x_k,u_k,θ,e_k). Which of the following are true? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "This equation can model any physical measurement d_k that is a function of state, input, and parameters.",
+      "B": "This equation must model measurable terminal voltage of a cell. That is, d_k=v_k.",
+      "C": "This equation may model measurable terminal voltage of a cell. That is, d_k may be equal to v_k.",
+      "D": "This equation describes d_k, which is a conceptual quantity only. It does not model any measurable quantity."
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "output_equation"
+  },
+  {
+    "id": 227,
+    "source_question_number": 1,
+    "question": "Consider the \"state equation\" describing the evolution of parameter values over time: θ_k=θ_{k-1}+r_{k-1}. In this equation, what is the role of r_{k-1}?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It is a random variable for which we compute a random sample value every filter iteration, which we add to the prior state estimate.",
+      "B": "It is a quantity that precisely describes how the parameter values change over time.",
+      "C": "It is a fictitious quantity that is never used directly by the xKF, but whose positive-definite covariance allows the xKF to adapt parameter values.",
+      "D": "It is a random quantity that enforces that model parameter values only degrade over time, and can never improve."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "state_equation"
+  },
+  {
+    "id": 228,
+    "source_question_number": 4,
+    "question": "If the estimate θ̂ is not adapting quickly enough to track changes to the true value of θ, what do you think you should do?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Decrease Σ_{ẽ}",
+      "B": "Increase Σ_{r̃}",
+      "C": "Decrease Σ_{r̃}",
+      "D": "Increase Σ_{ẽ}"
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "tuning"
+  },
+  {
+    "id": 229,
+    "source_question_number": 5,
+    "question": "If you have high confidence that your initial estimate for θ̂₀ is very good, how should you set your covariance matrices?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "You should have large values in Σ_{r̃}.",
+      "B": "You should have small values in Σ_{θ̃,0}⁺.",
+      "C": "You should have small values in Σ_{r̃}.",
+      "D": "You should have large values in Σ_{θ̃,0}⁺.",
+      "E": "You should have large values in Σ_{ẽ}.",
+      "F": "You should have small values in Σ_{ẽ}."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "initialization"
+  },
+  {
+    "id": 230,
+    "source_question_number": 2,
+    "question": "Which EKF computations require evaluating a recursive total derivative, different from what was required for state estimation? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The computation of Â_k^θ",
+      "B": "The computation of B̂_k^θ",
+      "C": "The computation of Ĉ_k^θ",
+      "D": "The computation of D̂_k^θ"
+    },
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "EKF_derivatives"
+  },
+  {
+    "id": 231,
+    "source_question_number": 3,
+    "question": "Which of the following partial derivatives must be computed to implement the steps of the EKF for parameter estimation? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The partial derivative ∂f/∂x",
+      "B": "The partial derivative ∂f/∂θ",
+      "C": "The partial derivative ∂h/∂x",
+      "D": "The partial derivative ∂h/∂θ"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "EKF_partial_derivatives"
+  },
+  {
+    "id": 232,
+    "source_question_number": 1,
+    "question": "Which steps are the same for EKF and SPKF for parameter estimation? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Step 1a: Parameter prediction time update",
+      "B": "Step 1b: Prediction error covariance time update",
+      "C": "Step 1c: Output prediction",
+      "D": "Step 2a: Estimator gain matrix",
+      "E": "Step 2b: Parameter estimate measurement update",
+      "F": "Step 2c: Estimate error covariance measurement update"
+    },
+    "answer": [
+      "A",
+      "B",
+      "E",
+      "F"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "EKF_vs_SPKF"
+  },
+  {
+    "id": 233,
+    "source_question_number": 4,
+    "question": "When implementing dual estimation using EKF, which total derivative(s) must be computed recursively?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Only dx_k/dθ, as with parameter estimation.",
+      "B": "Only Ĉ_k^θ=dh(·)/dθ",
+      "C": "Both dx_k/dθ and Ĉ_k^θ=dh(·)/dθ",
+      "D": "We must compute dh(·)/dθ, dx̂_k⁻/dθ, and dx̂_{k-1}⁺/dθ"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "dual_estimation"
+  },
+  {
+    "id": 234,
+    "source_question_number": 3,
+    "question": "What are advantages of dual estimation over joint estimation? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Dual estimation is more straightforward to implement. It is essentially the same algorithm used for nonlinear state estimation, but uses a larger \"state\" vector.",
+      "B": "Dual estimation is less computationally complex (requires fewer floating-point operations per iteration) due to smaller matrix operations.",
+      "C": "Dual estimation is better conditioned numerically due to how it handles different timescales of parameter and state variations.",
+      "D": "Dual estimation may give better estimates since it does not ignore possible correlations between state and parameter errors.",
+      "E": "Dual estimation may be implemented using SPKF or EKF, but joint estimation may be implemented only using EKF."
+    },
+    "answer": [
+      "B",
+      "C"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "dual_vs_joint"
+  },
+  {
+    "id": 235,
+    "source_question_number": 2,
+    "question": "What are advantages of joint estimation over dual estimation? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Joint estimation is better conditioned numerically due to how it handles different timescales of parameter and state variations.",
+      "B": "Joint estimation is less computationally complex (requires fewer floating-point operations per iteration) due to smaller matrix operations.",
+      "C": "Joint estimation may be implemented using SPKF or EKF, but dual estimation may be implemented only using EKF.",
+      "D": "Joint estimation is more straightforward to implement. It is essentially the same algorithm used for nonlinear state estimation, but uses a larger \"state\" vector.",
+      "E": "Joint estimation may give better estimates since it does not ignore possible correlations between state and parameter errors."
+    },
+    "answer": [
+      "D",
+      "E"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "joint_vs_dual"
+  },
+  {
+    "id": 236,
+    "source_question_number": 1,
+    "question": "Select all of the statements below which are true.",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Joint estimation uses a single nonlinear Kalman filter to estimate both system state and system parameters via a combined state/parameter vector.",
+      "B": "Dual estimation uses a single nonlinear Kalman filter to estimate both system state and system parameters via a combined state/parameter vector.",
+      "C": "Joint estimation uses two separate nonlinear Kalman filters to estimate both system state and system parameters via separate state and parameter vectors.",
+      "D": "Dual estimation uses two separate nonlinear Kalman filters to estimate both system state and system parameters via separate state and parameter vectors."
+    },
+    "answer": [
+      "A",
+      "D"
+    ],
+    "topic": "parameter_estimation",
+    "subtopic": "joint_vs_dual"
+  },
+  {
+    "id": 242,
+    "source_question_number": 10,
+    "question": "Which passive balancing circuit is appropriate for use with lithium-ion battery packs?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Passive balancing based on fixed shunt resistors.",
+      "B": "Passive balancing based on fixed shunt resistors with zener diodes.",
+      "C": "Passive balancing based on switched shunt resistors."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "passive_balancing"
+  },
+  {
+    "id": 243,
+    "source_question_number": 8,
+    "question": "Assuming that the BMS uses state-of-art estimation algorithms, which balancing criterion is likely to waste the most energy due to balancing the wrong cells?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Balancing based on estimates of total available energy for every cell.",
+      "B": "Balancing based on measured terminal voltages for every cell.",
+      "C": "Balancing based on SOC estimates for every cell."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "balancing_criteria"
+  },
+  {
+    "id": 244,
+    "source_question_number": 9,
+    "question": "For applications where the battery pack is frequently charged to a \"full\" SOC, which is true regarding balancing during normal operation, when not connected to a charger? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "There is no advantage to passive balancing, which simply generates unwanted heat and does not enhance available energy.",
+      "B": "Active balancing can provide benefit by moving charge from high SOC cells to low SOC cells, maximizing energy that can be delivered before the lowest cell encounters a minimum SOC limit.",
+      "C": "Active balancing can provide benefit by moving charge to configure SOCs of all cells to maximize discharge power capability.",
+      "D": "There is no advantage to active balancing as the energy and power available from the pack cannot be increased once the pack is disconnected from the charger."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "active_vs_passive"
+  },
+  {
+    "id": 245,
+    "source_question_number": 6,
+    "question": "In order to maximize the total energy that can be stored in a battery pack, which balancing strategy/strategies might be used? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Balancing at a maximum SOC value.",
+      "B": "Balancing at the mean SOC value.",
+      "C": "Balancing at the minimum SOC level.",
+      "D": "Dynamic balancing (continuously attempting to maintain all cell SOCs equal to each other)."
+    },
+    "answer": [
+      "A",
+      "D"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "energy_maximization"
+  },
+  {
+    "id": 246,
+    "source_question_number": 7,
+    "question": "In order to maximize the level of charge and/or discharge power from a battery pack, which balancing strategy/strategies might be used? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Balancing at a maximum SOC level.",
+      "B": "Balancing at the mean SOC level.",
+      "C": "Balancing at the minimum SOC level.",
+      "D": "Dynamic balancing (continuously attempting to maintain all cell SOCs such that every cell encounters a maximum or minimum voltage at the same time)."
+    },
+    "answer": [
+      "B",
+      "D"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "power_maximization"
+  },
+  {
+    "id": 247,
+    "source_question_number": 5,
+    "question": "What benefit(s) can arise from fast active balancing? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "If fast active balancing is used, we can balance battery packs that cannot be balanced using passive balancing methods.",
+      "B": "If fast active balancing is used, we can extract maximum power from the pack through the entire cycle, if all cells have their SOCs computed such that they encounter upper/lower voltage limits at the same time.",
+      "C": "If fast active balancing is used, the battery-pack's temperature is raised less than with passive-balancing systems.",
+      "D": "If fast active balancing is used, we can extract all energy from all cells if their SOCs can be kept equal through the entire cycle."
+    },
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "fast_active_balancing"
+  },
+  {
+    "id": 248,
+    "source_question_number": 4,
+    "question": "Why does a temperature difference between two cells in a battery pack lead to them becoming out of balance over time? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Because differences in temperature cause differences in coulombic efficiency.",
+      "B": "Because differences in temperature cause differences in self-discharge rates.",
+      "C": "Because differences in temperature cause differences in leakage currents.",
+      "D": "Because differences in temperature cause differences in total capacity.",
+      "E": "Because differences in temperature cause differences in series resistance."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "temperature_imbalance"
+  },
+  {
+    "id": 249,
+    "source_question_number": 2,
+    "question": "Which of the following is true regarding series-connected battery packs? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The weakest cell in the pack, in some sense, is the one that determines the limits of pack performance.",
+      "B": "The natural tendency is for the battery pack to become progressively less balanced.",
+      "C": "The natural tendency is for cells to balance automatically.",
+      "D": "The strongest cell in the pack, in some sense, is the one that determines the limits of pack performance."
+    },
+    "answer": [
+      "A",
+      "B"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "series_packs"
+  },
+  {
+    "id": 250,
+    "source_question_number": 3,
+    "question": "Which of the following causes will lead to growing long-term imbalance? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "Differences in the coulombic efficiencies among the cells in the battery pack.",
+      "B": "Differences in the self-discharge rates among the cells in the battery pack.",
+      "C": "Differences in the rates of leakage current among the cells in the battery pack.",
+      "D": "Differences in the total capacities among the cells in the battery pack.",
+      "E": "Differences in the series resistances among the cells in the battery pack."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "imbalance_causes"
+  },
+  {
+    "id": 251,
+    "source_question_number": 1,
+    "question": "If a battery pack is never balanced, which of the following could occur? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The charge power that can be accepted by the battery pack is reduced because one or more cells is at a higher state of charge than the other(s).",
+      "B": "The discharge power that can be delivered by the battery pack is reduced because one or more cells is at a lower state of charge than the other(s).",
+      "C": "The total energy that can be stored is reduced because one or more cells is at a higher state of charge than the other(s).",
+      "D": "The amount of energy that can be delivered to a load is reduced because one or more cells is at a lower state of charge than the other(s)."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "imbalance_effects"
+  },
+  {
+    "id": 252,
+    "source_question_number": 9,
+    "question": "Consider a battery pack where all cells are initially at rest at exactly 0% SOC. The highest coulombic efficiency is 1.0, and the lowest coulombic efficiency is 0.98. All cells have identical total capacity. After charging until the \"top\" cell reaches 100% SOC (without balancing), what is the lowest SOC in the battery pack? Enter your answer in percent, with 1 digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "98.0",
+    "topic": "cell_balancing",
+    "subtopic": "coulombic_efficiency_imbalance"
+  },
+  {
+    "id": 253,
+    "source_question_number": 10,
+    "question": "Consider a series-connected battery pack built from cells having total capacity all exactly equal to 5Ah. The leakage current drawn from each cell is random, between 10mA and 20mA. If the pack starts in a perfectly balanced state, what is the maximum SOC imbalance after 10h, in percent (balancing is turned \"off\" for this interval). Enter your answer with 1 digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "2.0",
+    "topic": "cell_balancing",
+    "subtopic": "leakage_imbalance"
+  },
+  {
+    "id": 254,
+    "source_question_number": 7,
+    "question": "In a vehicle application, the shared-bus architecture can be cost-neutral with respect to passive balancing because: (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The shared bus powered by the dc-dc converters can also provide 12V accessory power, removing the need for a costly separate high-voltage to low-voltage dc-dc converter.",
+      "B": "In mass production, the component costs of the dc-dc converters are very low.",
+      "C": "The shared-bus architecture is highly efficient, and reduces the size of the required cooling system compared with the requirements of passive balancing.",
+      "D": "The control of the dc-dc converters is simpler than control of other balancers, reducing computing power demanded from the BMS."
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "shared_bus"
+  },
+  {
+    "id": 256,
+    "source_question_number": 5,
+    "question": "What is the primary benefit of using a dc-dc converter versus passive balancing or either capacitor-based or inductor-based active balancing?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "The converter topology enables the balancing system, considered by itself, to be less expensive.",
+      "B": "The converter circuitry is easier to design.",
+      "C": "The converter circuitry yields a smaller final design footprint.",
+      "D": "The converter gives complete control over how much balancing current is added to or removed from every cell."
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "dc_dc_converter"
+  },
+  {
+    "id": 257,
+    "source_question_number": 6,
+    "question": "What are some advantages of a shared-bus architecture versus some other balancing architectures? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The shared bus can bias balancing points by using an appropriate balancing metric such that the power-delivery capability of the pack is maximized.",
+      "B": "The shared bus can \"balance\" cells at different setpoints, depending on the balancing metric, in such a way that pack service life is maximized.",
+      "C": "The shared bus itself can be used to power auxiliary low-voltage loads.",
+      "D": "The shared bus can quickly move energy from \"strong\" to \"weak\" cells, utilizing all possible energy in a battery pack."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "shared_bus"
+  },
+  {
+    "id": 258,
+    "source_question_number": 3,
+    "question": "What are some advantages of transformer-based balancer designs? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "They waste less energy than passive designs.",
+      "B": "They are faster than capacitor-based designs, in general.",
+      "C": "They are less expensive than passive and capacitor-based designs.",
+      "D": "They are more compact than passive and capacitor-based designs."
+    },
+    "answer": [
+      "A",
+      "B"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "transformer_balancing"
+  },
+  {
+    "id": 259,
+    "source_question_number": 4,
+    "question": "What are attributes of an ideal transformer with n:1 ratio of primary:secondary windings?",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The secondary voltage is 1/n times the primary voltage.",
+      "B": "The secondary current is n times the primary current.",
+      "C": "The secondary voltage is n times the primary voltage.",
+      "D": "The secondary current is 1/n times the primary current."
+    },
+    "answer": [
+      "A",
+      "B"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "transformer"
+  },
+  {
+    "id": 260,
+    "source_question_number": 1,
+    "question": "For switched-capacitor balancing, what is the change in cell SOC in one switching event if Δv=0.1V, C=0.5F, and Q=15Ah? Enter your answer in percent, with 6 digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.000093",
+    "topic": "cell_balancing",
+    "subtopic": "switched_capacitor"
+  },
+  {
+    "id": 261,
+    "source_question_number": 2,
+    "question": "Comparing the multiple switched capacitor (MSC) design to the single switched capacitor (SSC) design, which is true?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "MSC uses simpler controls, but SSC can balance more quickly.",
+      "B": "SSC uses simpler controls, but MSC can balance more quickly.",
+      "C": "SSC is both simpler to control and can balance more quickly.",
+      "D": "MSC is both simpler to control and can balance more quickly."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "cell_balancing",
+    "subtopic": "switched_capacitor"
+  },
+  {
+    "id": 264,
+    "source_question_number": 6,
+    "question": "Consider a battery pack for which i_max=900A, and for which we have computed that i^{dis,soc}_{max}=800A and i^{dis,volt}_{max}=850A. What is i^{dis}_{max}? Enter your answer in amperes, with 1 digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "800.0",
+    "topic": "power_estimation",
+    "subtopic": "current_limits"
+  },
+  {
+    "id": 265,
+    "source_question_number": 7,
+    "question": "Consider a battery pack for which i_min=-700A, and for which we have computed that i^{chg,soc}_{min}=-850A and i^{chg,volt}_{min}=-950A. What is i^{chg}_{min}? Enter your answer in amperes, with 1 digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "-700.0",
+    "topic": "power_estimation",
+    "subtopic": "current_limits"
+  },
+  {
+    "id": 267,
+    "source_question_number": 3,
+    "question": "For this question, consider a single cell (N_s=N_p=1) for which v_min=2.5V, v_max=4.1V, R_dis=10mΩ, R_chg=12mΩ and the present open-circuit voltage is 3.8V. What is i^{chg,volt}_{min}? Enter your answer in amperes, with 1 digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "-25.0",
+    "topic": "power_estimation",
+    "subtopic": "charge_current_limit"
+  },
+  {
+    "id": 268,
+    "source_question_number": 4,
+    "question": "For this question, consider a single cell (N_s=N_p=1) for which v_min=2.5V, v_max=4.1V, R_dis=10mΩ, R_chg=12mΩ and the present open-circuit voltage is 3.8V. What is the HPPC charge power in watts? Enter your answer with 1 digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "325.0",
+    "topic": "power_estimation",
+    "subtopic": "HPPC_charge_power"
+  },
+  {
+    "id": 269,
+    "source_question_number": 5,
+    "question": "For this question, consider a single cell (N_s=N_p=1) for which z_min=0.1, z_max=0.9, Q=15Ah, ΔT=10s, z(t)=0.6 and η=1.0. What is i^{chg,soc}_{min}? Enter your answer in amperes, with 1 digit to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "-1620.0",
+    "topic": "power_estimation",
+    "subtopic": "SOC_current_limit"
+  },
+  {
+    "id": 270,
+    "source_question_number": 1,
+    "question": "What is the goal of power-limit estimates?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "To provide discharge and/or charge power limits, guaranteed to be safe if maintained for the next ΔT seconds, updated once every ΔT seconds.",
+      "B": "To provide discharge and/or charge power limits, guaranteed to be safe if maintained for the next ΔT seconds, updated more frequently than once every ΔT seconds.",
+      "C": "To provide discharge and/or charge power limits, guaranteed to be safe if maintained for the next ΔT seconds, updated less frequently than once every ΔT seconds."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "power_estimation",
+    "subtopic": "power_limits_goal"
+  },
+  {
+    "id": 271,
+    "source_question_number": 2,
+    "question": "Which of the following are limitations to the methods you will learn? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "They do not take into consideration equations that predict whether manufacturer voltage limits will be violated when computing battery power limits.",
+      "B": "They do not take into consideration equations that directly predict incremental damage when computing power limits.",
+      "C": "They do not take into consideration equations that predict whether cell SOC limits will be violated when computing power limits.",
+      "D": "They do not take into consideration equations that predict whether load maximum power limits will be violated when computing battery power limits.",
+      "E": "They do not take into consideration equations that predict whether electronics maximum current limits will be violated when computing battery power limits."
+    },
+    "answer": [
+      "B",
+      "E"
+    ],
+    "topic": "power_estimation",
+    "subtopic": "limitations"
+  },
+  {
+    "id": 272,
+    "source_question_number": 10,
+    "question": "Refer to slide 6 of the notes from lesson 5.4.5. In the example, at around time 3.05h, why does \"SPKF Bisection\" allow less (absolute) charge power than \"True Bisection\"?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Because the \"True Bisection\" method takes into account error bounds on the state estimate, and this uncertainty causes the \"True Bisection\" estimate to be less conservative.",
+      "B": "Because the \"SPKF Bisection\" method takes into account error bounds on the state estimate, and this uncertainty causes the SPKF Bisection estimate to be less conservative.",
+      "C": "Because the \"SPKF Bisection\" method takes into account error bounds on the state estimate, and this uncertainty causes the \"SPKF Bisection\" estimate to be more conservative.",
+      "D": "Because the \"True Bisection\" method takes into account error bounds on the state estimate, and this uncertainty causes the \"True Bisection\" estimate to be more conservative."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "power_estimation",
+    "subtopic": "bisection_method"
+  },
+  {
+    "id": 273,
+    "source_question_number": 9,
+    "question": "Refer to slide 4 of the notes from lesson 5.4.5. In the example, at around time 3.55h, why does \"True Bisection\" allow less discharge power than HPPC?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Because a recent strong discharge pulse has caused cell terminal voltage to drop close to the lower voltage limit, and there is less voltage margin at this time.",
+      "B": "Because a recent strong charge pulse has caused cell terminal voltage to rise close to the upper voltage limit, and there is less voltage margin at this time.",
+      "C": "Because a recent strong charge pulse has caused cell terminal voltage to drop close to the lower voltage limit, and there is less voltage margin at this time.",
+      "D": "Because a recent strong discharge pulse has caused cell terminal voltage to rise close to the upper voltage limit, and there is less voltage margin at this time."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "power_estimation",
+    "subtopic": "bisection_vs_HPPC"
+  },
+  {
+    "id": 274,
+    "source_question_number": 8,
+    "question": "Which of the following statements are true? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The bisection method can use state estimates and bounds provided by a nonlinear Kalman-filter state estimator as its input.",
+      "B": "The bisection method can correctly account for and take advantage of recent strong discharge pulses when computing charge power.",
+      "C": "The bisection method requires less computation than the HPPC method.",
+      "D": "The bisection method can correctly account for and take advantage of recent strong charge pulses when computing discharge power."
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "topic": "power_estimation",
+    "subtopic": "bisection_method"
+  },
+  {
+    "id": 278,
+    "source_question_number": 3,
+    "question": "The new method for computing power limits changes which of the following? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "It changes how to compute the battery pack's maximum permitted absolute power based on maintaining electronics current limits.",
+      "B": "It changes how to compute the battery pack's maximum permitted absolute power based on maintaining voltage limits.",
+      "C": "It changes how to compute the battery pack's maximum permitted absolute power based on maintaining load power limits.",
+      "D": "It changes how to compute the battery pack's maximum permitted absolute power based on maintaining state-of-charge limits."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "power_estimation",
+    "subtopic": "new_method"
+  },
+  {
+    "id": 280,
+    "source_question_number": 1,
+    "question": "What are some limitations of the (modified) HPPC method that you learned last week? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The cell model it is based on is too primitive to give precise results.",
+      "B": "The method does not compute power to minimize degradation directly.",
+      "C": "The method assumes that the cell is in equilibrium, which is unrealistic in general.",
+      "D": "The method cannot enforce limits on minimum and/or maximum state of charge."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "topic": "power_estimation",
+    "subtopic": "HPPC_limitations"
+  },
+  {
+    "id": 281,
+    "source_question_number": 2,
+    "question": "Suppose that x=x+0.25u. Then, if k_ΔT=25, x=0.5, and u=0.01 for the next k_ΔT time samples, what will be x[k+k_ΔT]? Enter your answer with 2 digits to the right of the decimal point.",
+    "type": "numeric",
+    "options": null,
+    "answer": "0.56",
+    "topic": "power_estimation",
+    "subtopic": "state_propagation"
+  },
+  {
+    "id": 282,
+    "source_question_number": 5,
+    "question": "Which BMS algorithms will need to be changed when switching from equivalent-circuit models to physics-based models? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The algorithm that computes an estimate of total capacity (as part of computing state-of-health).",
+      "B": "The algorithm that computes dynamic discharge and charge power limits for the next ΔT seconds.",
+      "C": "The algorithm that computes an estimate of the battery-pack total energy.",
+      "D": "The algorithm that optimizes the profile of power versus time for fast-charging a battery pack.",
+      "E": "The strategy for pricing energy \"loaned\" to the grid when an electric vehicle is plugged in."
+    },
+    "answer": [
+      "B",
+      "D",
+      "E"
+    ],
+    "topic": "future_BMS",
+    "subtopic": "physics_based_models"
+  },
+  {
+    "id": 283,
+    "source_question_number": 4,
+    "question": "Which time-varying physical variables must be known (e.g., by an estimation algorithm) in real time to be able to optimize a tradeoff between performance and life? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "The concentrations of lithium at different locations internal to the cell.",
+      "B": "The mechanical stresses at different locations internal to the cell.",
+      "C": "The magnitude of the electrical current passing through the cell.",
+      "D": "The state-of-charge of the cell.",
+      "E": "The electrical potentials at different locations internal to the cell."
+    },
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "topic": "future_BMS",
+    "subtopic": "real_time_variables"
+  },
+  {
+    "id": 284,
+    "source_question_number": 3,
+    "question": "When computing power limits for a battery cell, what present-day design constraint should be eliminated and replaced by a different constraint?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Constraints on the permitted range of minimum to maximum terminal voltage.",
+      "B": "Constraints on the permitted range of minimum to maximum load current.",
+      "C": "Constraints on the permitted range of minimum to maximum state-of-charge.",
+      "D": "Constraints on the permitted range of minimum to maximum load power.",
+      "E": "Constraints on the permitted range of minimum to maximum cell temperature."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "future_BMS",
+    "subtopic": "design_constraints"
+  },
+  {
+    "id": 285,
+    "source_question_number": 2,
+    "question": "If BMS algorithms were able to optimize battery-pack performance versus rate of aging directly, what benefits might be attained via only a software upgrade to the BMS software? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "We might achieve significantly better state-of-charge estimates.",
+      "B": "We might be able to charge a battery pack more quickly than present algorithms allow.",
+      "C": "We might achieve significantly better state-of-health estimates.",
+      "D": "We might achieve extended service life from the battery pack.",
+      "E": "We might be able to extract more power than present power-limits algorithms allow."
+    },
+    "answer": [
+      "B",
+      "D",
+      "E"
+    ],
+    "topic": "future_BMS",
+    "subtopic": "optimization_benefits"
+  },
+  {
+    "id": 286,
+    "source_question_number": 1,
+    "question": "Which BMS algorithm has present limitations that could be improved very significantly using future advanced methods?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Balancing (equalization) algorithms",
+      "B": "Total-energy estimation algorithms",
+      "C": "State-of-health estimation algorithms",
+      "D": "Available-power estimation algorithms",
+      "E": "State-of-charge estimation algorithms"
+    },
+    "answer": [
+      "D"
+    ],
+    "topic": "future_BMS",
+    "subtopic": "algorithm_improvement"
+  },
+  {
+    "id": 289,
+    "source_question_number": 2,
+    "question": "Most of the physics-based equations that describe operation of a lithium-ion cell are dominated by which phenomenon?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Migration",
+      "B": "Radiation",
+      "C": "Diffusion",
+      "D": "Conduction",
+      "E": "Convection"
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "physics_based_models",
+    "subtopic": "transport_phenomena"
+  },
+  {
+    "id": 290,
+    "source_question_number": 3,
+    "question": "Under diffusion, lithium moves internal to a cell in which way?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "From a region of low potential to a region of high potential.",
+      "B": "From a region of high concentration to a region of low concentration.",
+      "C": "From a region of low pressure to a region of high pressure.",
+      "D": "From a region of high pressure to a region of low pressure.",
+      "E": "From a region of low concentration to a region of high concentration.",
+      "F": "From a region of high potential to a region of low potential."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "physics_based_models",
+    "subtopic": "diffusion"
+  },
+  {
+    "id": 291,
+    "source_question_number": 1,
+    "question": "In a physics-based model, which variable(s) model the concentrations of lithium at some location internal to the cell? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "φ_s(x,t)",
+      "B": "c_e(x,t)",
+      "C": "φ_e(x,t)",
+      "D": "j(x,t)",
+      "E": "c_{s,e}(x,t)",
+      "F": "c_s(x,r,t)"
+    },
+    "answer": [
+      "E",
+      "F"
+    ],
+    "topic": "physics_based_models",
+    "subtopic": "model_variables"
+  },
+  {
+    "id": 299,
+    "source_question_number": 2,
+    "question": "The sequence of steps for creating a reduced-order model using the DRA is:",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Start with transfer function, convert to continuous-time step response, then to unit-pulse response, then to continuous-time impulse response, then to state-space model via the Ho-Kalman method.",
+      "B": "Start with transfer function, convert to continuous-time step response, then to continuous-time impulse response, then to unit-pulse response, then to state-space model via the Ho-Kalman method.",
+      "C": "Start with transfer function, convert to continuous-time impulse response, then to continuous-time step response, then to unit-pulse response, then to state-space model via the Ho-Kalman method.",
+      "D": "Start with transfer function, convert to unit-pulse response, then to continuous-time impulse response, then to continuous-time step response, then to state-space model via the Ho-Kalman method."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "physics_based_models",
+    "subtopic": "DRA"
+  },
+  {
+    "id": 300,
+    "source_question_number": 3,
+    "question": "In order to create a reduced-order model for use by a battery-management system, how many times must the DRA be executed?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "It must be executed every time the BMS is turned off.",
+      "B": "It must be executed every time the BMS is turned on.",
+      "C": "It must be executed once only to create the reduced-order model; after that, the BMS can reuse this model as often as desired.",
+      "D": "It must be executed every time the battery-pack is plugged into a charger."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "physics_based_models",
+    "subtopic": "DRA"
+  },
+  {
+    "id": 301,
+    "source_question_number": 1,
+    "question": "For acceptable accuracy, the infinite-state physics-based PDE model can be reduced to about how many states?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Five states total to reproduce all electrochemical variables at all spatial locations in the cell.",
+      "B": "Five states per individual electrochemical variable to reproduce all variables at all spatial locations in the cell.",
+      "C": "Five states per spatial location in the cell to reproduce all electrochemical variables.",
+      "D": "Five states per each combination of individual electrochemical variable and spatial locations in the cell."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "physics_based_models",
+    "subtopic": "model_reduction"
+  },
+  {
+    "id": 304,
+    "source_question_number": 3,
+    "question": "Which degradation models are simple enough and accurate enough to be used when computing power limits for a cell?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "0-d models of both SEI-layer growth and lithium plating.",
+      "B": "A 0-d model of SEI-layer growth and a 1-d model of lithium plating.",
+      "C": "A 1-d model of SEI-layer growth and a 0-d model of lithium plating.",
+      "D": "1-d models of both SEI-layer growth and lithium plating."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "degradation_models",
+    "subtopic": "model_complexity"
+  },
+  {
+    "id": 305,
+    "source_question_number": 1,
+    "question": "The solid-electrolyte interphase (SEI) layer grows fastest (and hence capacity fade and power fade increase fastest) under which conditions?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "When the cell is at a high state-of-charge and the absolute discharge current is high.",
+      "B": "When the cell is at a low state-of-charge and the absolute discharge current is high.",
+      "C": "When the cell is at a high state-of-charge and the absolute charge current is high.",
+      "D": "When the cell is at a low state-of-charge and the absolute charge current is high."
+    },
+    "answer": [
+      "A"
+    ],
+    "topic": "degradation_models",
+    "subtopic": "SEI_growth_conditions"
+  },
+  {
+    "id": 306,
+    "source_question_number": 2,
+    "question": "Lithium plating tends to occur first at what spatial locations within the cell?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "In the negative electrode, near the current collector.",
+      "B": "In the negative electrode, near the separator.",
+      "C": "In the positive electrode, near the separator.",
+      "D": "In the positive electrode, near the current collector."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "degradation_models",
+    "subtopic": "lithium_plating"
+  },
+  {
+    "id": 307,
+    "source_question_number": 3,
+    "question": "How does the dynamic power-limits problem map into a quadratic-programming framework? (Select all that apply.)",
+    "type": "multiple_choice_multi",
+    "options": {
+      "A": "\"f\" is a vector that causes the solution to consider the initial state of the state-space model.",
+      "B": "\"H\" is a weighting matrix depending on the state-space cell model and penalties on missing the desired end state.",
+      "C": "\"U\" is the profile of cell current to be optimally computed.",
+      "D": "The inequality bounds, specified by A_ineq and B_ineq, enforce desired constraints on Y."
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "topic": "optimization",
+    "subtopic": "quadratic_programming"
+  },
+  {
+    "id": 308,
+    "source_question_number": 1,
+    "question": "For plug-in charging, why does the optimal solution first discharge the pack to z_min before charging to z_max?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "Because there is less wear on the charger electronics if they are used bidirectionally.",
+      "B": "Because SEI growth is fastest at high state-of-charge and so we desire to minimize the time that the pack dwells near high states-of-charge.",
+      "C": "Because lithium plating is stripped by discharge and capacity is returned to the cell before charging.",
+      "D": "Because we desire to sell energy back to the grid to make charging more affordable."
+    },
+    "answer": [
+      "B"
+    ],
+    "topic": "optimization",
+    "subtopic": "fast_charging"
+  },
+  {
+    "id": 309,
+    "source_question_number": 2,
+    "question": "How does the fast-charge problem map into the nonlinear-programming framework?",
+    "type": "multiple_choice_single",
+    "options": {
+      "A": "\"x\" is state-of-charge, the inequality constraint enforces the desired final state-of-charge, and equality constraints enforce ranges on intermediate states-of-charge and current.",
+      "B": "\"x\" is state-of-charge, the equality constraint enforces the desired final state-of-charge, and inequality constraints enforce ranges on intermediate states-of-charge and current.",
+      "C": "\"x\" is current, the equality constraint enforces the desired final state-of-charge, and inequality constraints enforce ranges on intermediate states-of-charge and current.",
+      "D": "\"x\" is current, the inequality constraint enforces the desired final state-of-charge, and equality constraints enforce ranges on intermediate states-of-charge and current."
+    },
+    "answer": [
+      "C"
+    ],
+    "topic": "optimization",
+    "subtopic": "fast_charging"
+  }
+]

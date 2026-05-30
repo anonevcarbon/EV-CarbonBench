@@ -1,0 +1,34 @@
+[
+  {
+    "input_file": "data/subject_qa_raw/thermodynamics_and_energy_systems.json",
+    "output_file": "data/subject_qa_cleaned/thermodynamics_and_energy_systems.json",
+    "original_count": 30000,
+    "cleaned_count": 3876,
+    "dropped": {
+      "too_short_after_clean": 3978,
+      "deduped_variants": 22146
+    }
+  },
+  {
+    "input_file": "data/subject_qa_raw/electrochemistry_and_battery_modeling.json",
+    "output_file": "data/subject_qa_cleaned/electrochemistry_and_battery_modeling.json",
+    "original_count": 30000,
+    "cleaned_count": 4006,
+    "dropped": {
+      "too_short_after_clean": 2718,
+      "low_signal": 168,
+      "deduped_variants": 23108
+    }
+  },
+  {
+    "input_file": "data/subject_qa_raw/vehicle_dynamics_and_energy_consumption_modeling.json",
+    "output_file": "data/subject_qa_cleaned/vehicle_dynamics_and_energy_consumption_modeling.json",
+    "original_count": 30000,
+    "cleaned_count": 3616,
+    "dropped": {
+      "too_short_after_clean": 5260,
+      "low_signal": 70,
+      "deduped_variants": 21054
+    }
+  }
+]

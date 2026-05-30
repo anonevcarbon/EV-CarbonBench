@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+outputs/
+results/
+tmp/
+artifacts/
+
+.DS_Store
+Thumbs.db

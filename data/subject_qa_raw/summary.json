@@ -1,0 +1,17 @@
+{
+  "thermo": {
+    "records": 1750,
+    "qa_pairs": 30000,
+    "output_file": "data/subject_qa_raw/thermodynamics_and_energy_systems.json"
+  },
+  "electrochem": {
+    "records": 520,
+    "qa_pairs": 30000,
+    "output_file": "data/subject_qa_raw/electrochemistry_and_battery_modeling.json"
+  },
+  "vehicle": {
+    "records": 923,
+    "qa_pairs": 30000,
+    "output_file": "data/subject_qa_raw/vehicle_dynamics_and_energy_consumption_modeling.json"
+  }
+}

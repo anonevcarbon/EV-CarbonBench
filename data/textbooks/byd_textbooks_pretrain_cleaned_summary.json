@@ -1,0 +1,10 @@
+{
+  "input_file": "data/textbooks/byd_textbooks_pretrain.json",
+  "output_file": "data/textbooks/byd_textbooks_pretrain_cleaned.json",
+  "original_count": 3193,
+  "cleaned_count": 3154,
+  "dropped": {
+    "too_short_after_clean": 38,
+    "duplicate_chunk": 1
+  }
+}
